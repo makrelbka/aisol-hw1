@@ -17,6 +17,7 @@ from common import (  # noqa: E402
     evaluate_rankings,
     load_questions,
     load_tree,
+    normalize_chunk_scores,
     promote_parents,
     rank_baseline,
     rank_sections,
@@ -71,6 +72,7 @@ def main():
 
         t_sims = emb["tree"] @ qemb[i]
         t_sids = [c["section_id"] for c in chunks["tree"]]
+        t_sims = normalize_chunk_scores(t_sims)
         per_sec = aggregate_section_scores(t_sims, t_sids)
         per_sec = promote_parents(per_sec, by_id)
         rankings["tree"][q["id"]] = rank_sections(per_sec, by_id, top_k=MRR_K)

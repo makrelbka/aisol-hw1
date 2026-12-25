@@ -292,9 +292,27 @@ def chunk_tree(sections):
     return chunks
 
 
+def normalize_chunk_scores(chunk_scores):
+    """Standardize chunk similarities per query (negative excess clipped to 0).
+
+    E5 cosine similarities occupy a narrow high band (e.g. 0.77..0.91), so a
+    raw decayed sum makes long sections win purely by chunk count. We convert
+    each chunk score to excess over the query mean in standard deviations.
+    """
+    xs = [float(x) for x in chunk_scores]
+    if not xs:
+        return []
+    mu = sum(xs) / len(xs)
+    var = sum((x - mu) ** 2 for x in xs) / len(xs)
+    sd = var ** 0.5
+    if sd == 0:
+        return [0.0] * len(xs)
+    return [max(0.0, (x - mu) / sd) for x in xs]
+
+
 def aggregate_section_scores(chunk_scores, chunk_section_ids,
                              weights=DECAY_WEIGHTS):
-    """Per-section score: decayed sum of its top chunk similarities."""
+    """Per-section score: decayed sum of its top chunk similarities"""
     per = defaultdict(list)
     for score, sid in zip(chunk_scores, chunk_section_ids):
         per[sid].append(float(score))

@@ -6,6 +6,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 from common import (  # noqa: E402
     aggregate_section_scores,
+    normalize_chunk_scores,
     promote_parents,
     rank_baseline,
     rank_sections,
@@ -32,6 +33,15 @@ def make_tree():
 def test_aggregate_decay_weights():
     scores = aggregate_section_scores([0.9, 0.5, 0.8], ["a", "a", "a"])
     assert abs(scores["a"] - (0.9 + 0.5 * 0.8 + 0.25 * 0.5)) < 1e-9
+
+
+def test_normalize_chunk_scores_makes_scores_comparable():
+    # narrow high band: a 4-chunk at-mean section must not beat one strong chunk
+    raw = [0.80] * 4 + [0.85] + [0.78] * 5
+    z = normalize_chunk_scores(raw)
+    assert min(z) == 0.0
+    agg = aggregate_section_scores(z, ["long"] * 4 + ["one"] + ["other"] * 5)
+    assert agg["one"] > agg["long"]
 
 
 def test_promote_parent_conditions():
