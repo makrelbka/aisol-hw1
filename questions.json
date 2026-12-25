@@ -1,0 +1,329 @@
+{
+  "meta": {
+    "count": 30,
+    "types": {"local": 10, "hierarchical": 10, "cross-reference": 10},
+    "language": "English",
+    "corpus": "omp.sh/docs @ can1357/oh-my-pi",
+    "gold_definition": "local: the one section containing the answer; hierarchical: parent section(s) + the subsection(s) holding the rule/details; cross-reference: the destination section(s) reached through a cross-reference link from link_from.",
+    "frozen_before_evaluation": true
+  },
+  "questions": [
+    {
+      "id": "L01",
+      "type": "local",
+      "question": "Which approval mode runs read and write tool calls automatically but still prompts before exec calls such as bash, eval, browser, and task?",
+      "gold": ["approvals#choose-an-approval-mode"],
+      "evidence": [
+        {"section_id": "approvals#choose-an-approval-mode", "quote": "| `write` | **Write** | `read` and `write` calls | `exec` calls (`bash`, `eval`, `browser`, `task`, etc.) |"}
+      ]
+    },
+    {
+      "id": "L02",
+      "type": "local",
+      "question": "In the default compaction method order, which step creates a structured continuation brief in the background, and what does the step before it do?",
+      "gold": ["context#how-automatic-compaction-works"],
+      "evidence": [
+        {"section_id": "context#how-automatic-compaction-works", "quote": "1. `remote`: provider-native server compaction when the active route supports it."},
+        {"section_id": "context#how-automatic-compaction-works", "quote": "2. `handoff`: generates a structured continuation brief covering goals, decisions, progress, and next steps, in the background and over the warm prompt cache."}
+      ]
+    },
+    {
+      "id": "L03",
+      "type": "local",
+      "question": "Which kinds of data are explicitly absent from a saved session file, for example streaming output, credentials, settings, and prompt history?",
+      "gold": ["session-format#what-the-file-does-not-contain"],
+      "evidence": [
+        {"section_id": "session-format#what-the-file-does-not-contain", "quote": "- Output that was still streaming. A message is written when it is complete."},
+        {"section_id": "session-format#what-the-file-does-not-contain", "quote": "- Credentials. Sign-ins and API keys are stored elsewhere; see [Credentials & secrets](/docs/secrets)."},
+        {"section_id": "session-format#what-the-file-does-not-contain", "quote": "- Prompt history and idle recaps, which omp keeps in a separate database."}
+      ]
+    },
+    {
+      "id": "L04",
+      "type": "local",
+      "question": "What does `/fork` do, and how does it differ from `/rewind`?",
+      "gold": ["session-tree#fork-into-an-independent-session-fork"],
+      "evidence": [
+        {"section_id": "session-tree#fork-into-an-independent-session-fork", "quote": "Run `/fork` to duplicate the entire current session—its tree, history, and artifacts—into a new saved session and switch to it immediately. Unlike `/rewind`, `/fork` does not ask you to pick an earlier turn; it snapshots where you are right now."}
+      ]
+    },
+    {
+      "id": "L05",
+      "type": "local",
+      "question": "When two MCP server definitions come from different sources, which one wins, and what is the highest-priority location omp reads?",
+      "gold": ["mcp#where-omp-finds-servers"],
+      "evidence": [
+        {"section_id": "mcp#where-omp-finds-servers", "quote": "1. `.omp/mcp.json` in the project, then your user `mcp.json`."},
+        {"section_id": "mcp#where-omp-finds-servers", "quote": "When two sources define the same server, the first one wins. Definitions are not merged."}
+      ]
+    },
+    {
+      "id": "L06",
+      "type": "local",
+      "question": "In headless text output mode, what is printed to stdout, and what goes to stderr?",
+      "gold": ["headless#choose-an-output-mode/text"],
+      "evidence": [
+        {"section_id": "headless#choose-an-output-mode/text", "quote": "Text mode prints only the text of the final assistant message. Tool calls, intermediate messages, and thinking are left out. Add `--print-thoughts` to include thinking blocks."},
+        {"section_id": "headless#choose-an-output-mode/text", "quote": "stderr carries what a person watching the job would want to know:"},
+        {"section_id": "headless#choose-an-output-mode/text", "quote": "- The error message, when the run fails. In that case stdout stays empty."}
+      ]
+    },
+    {
+      "id": "L07",
+      "type": "local",
+      "question": "Which files and folders does omp filter out before a review, and what message appears if nothing remains to review?",
+      "gold": ["review#what-gets-reviewed"],
+      "evidence": [
+        {"section_id": "review#what-gets-reviewed", "quote": "Lock files such as `package-lock.json`, `Cargo.lock`, and `poetry.lock`"},
+        {"section_id": "review#what-gets-reviewed", "quote": "Top-level `dist/`, `build/`, and `out/` folders, and `node_modules`"},
+        {"section_id": "review#what-gets-reviewed", "quote": "If nothing is left, the review stops with **No reviewable files (all changes filtered out)** instead of reporting a clean result."}
+      ]
+    },
+    {
+      "id": "L08",
+      "type": "local",
+      "question": "Where does omp look for project-scoped skills, and does it load skills from `~/.claude/skills/`?",
+      "gold": ["skills#where-skills-are-found"],
+      "evidence": [
+        {"section_id": "skills#where-skills-are-found", "quote": "| `.omp/skills/` | Project | Checked in the directory you start omp from and each parent up to the repository root. |"},
+        {"section_id": "skills#where-skills-are-found", "quote": "omp does not read skills from another agent's home directory, such as `~/.claude/skills/` or `~/.codex/skills/`."}
+      ]
+    },
+    {
+      "id": "L09",
+      "type": "local",
+      "question": "In a stream rule file, what does the `condition` frontmatter field define, and what does `scope` limit?",
+      "gold": ["ttsr#write-your-first-rule"],
+      "evidence": [
+        {"section_id": "ttsr#write-your-first-rule", "quote": "The frontmatter says when the rule fires: `condition` is a regular expression, and `scope` limits it to the `bash` tool. The body is the correction the model receives."}
+      ]
+    },
+    {
+      "id": "L10",
+      "type": "local",
+      "question": "Which built-in role is meant for fast, low-cost utility work and is the default handoff target for Prewalk, and which role handles difficult reasoning and review?",
+      "gold": ["roles#assign-built-in-roles/all-built-in-roles"],
+      "evidence": [
+        {"section_id": "roles#assign-built-in-roles/all-built-in-roles", "quote": "| `smol` | Fast, low-cost utility work and the default handoff target for [Prewalk](/docs/prewalk). |"},
+        {"section_id": "roles#assign-built-in-roles/all-built-in-roles", "quote": "| `slow` | Difficult reasoning and review where extra latency is acceptable. |"}
+      ]
+    },
+    {
+      "id": "H01",
+      "type": "hierarchical",
+      "question": "What is omp's default compaction method order, and at what token count does automatic compaction trigger by default on a million-token model?",
+      "gold": ["context#how-automatic-compaction-works", "context#how-automatic-compaction-works/current-trigger-rules"],
+      "evidence": [
+        {"section_id": "context#how-automatic-compaction-works", "quote": "When usage still crosses the trigger, omp walks `compaction.methodOrder` in order and falls through if a method is unavailable or fails. The default order is:"},
+        {"section_id": "context#how-automatic-compaction-works/current-trigger-rules", "quote": "- **Default rule (`thresholdPercent: -1`, `thresholdTokens: -1`)**: omp compacts at the active model's **context window minus its reserve, capped at 690,000 tokens**. Million-token models therefore compact at 690K tokens by default rather than waiting for 1M."}
+      ]
+    },
+    {
+      "id": "H02",
+      "type": "hierarchical",
+      "question": "Which memory backends does omp offer, and how does the mnemopi backend scope memory across projects by default?",
+      "gold": ["memory#choose-a-backend", "memory#choose-a-backend/mnemopi"],
+      "evidence": [
+        {"section_id": "memory#choose-a-backend", "quote": "| Searchable memory you can add to, correct, and forget one item at a time | `mnemopi` | A database on your machine |"},
+        {"section_id": "memory#choose-a-backend", "quote": "Only one backend is active at a time."},
+        {"section_id": "memory#choose-a-backend/mnemopi", "quote": "| `per-project` (default) | Each project folder has its own memory. Nothing is shared. |"}
+      ]
+    },
+    {
+      "id": "H03",
+      "type": "hierarchical",
+      "question": "What does `--mode json` output in headless runs, and how does text mode differ from it?",
+      "gold": ["headless#choose-an-output-mode", "headless#choose-an-output-mode/json-event-stream", "headless#choose-an-output-mode/text"],
+      "evidence": [
+        {"section_id": "headless#choose-an-output-mode", "quote": "| `json` | One JSON object per line: the session header, then every event | Logs, dashboards, extracting tool calls or usage |"},
+        {"section_id": "headless#choose-an-output-mode/json-event-stream", "quote": "JSON mode prints every event as it happens."},
+        {"section_id": "headless#choose-an-output-mode/text", "quote": "Text mode prints only the text of the final assistant message. Tool calls, intermediate messages, and thinking are left out. Add `--print-thoughts` to include thinking blocks."}
+      ]
+    },
+    {
+      "id": "H04",
+      "type": "hierarchical",
+      "question": "What are the OpenAI routes omp supports, and what must be configured for Azure OpenAI?",
+      "gold": ["providers#openai", "providers#openai/azure-openai"],
+      "evidence": [
+        {"section_id": "providers#openai", "quote": "| Azure OpenAI | `azure` | `AZURE_OPENAI_API_KEY` and an endpoint | `gpt-5.5` |"},
+        {"section_id": "providers#openai/azure-openai", "quote": "Set `AZURE_OPENAI_API_KEY` and an endpoint:"},
+        {"section_id": "providers#openai/azure-openai", "quote": "Without an endpoint, omp stops with **Azure OpenAI base URL is required.** Check the route with `omp models azure`."}
+      ]
+    },
+    {
+      "id": "H05",
+      "type": "hierarchical",
+      "question": "What do `/fast`, `/ultrafast`, and `/slow` do, and how does `/slow` behave on a Claude subscription after the 5-hour limit is hit?",
+      "gold": ["usage#change-speed-with-fast-ultrafast-and-slow", "usage#change-speed-with-fast-ultrafast-and-slow/anthropic-slow-mode"],
+      "evidence": [
+        {"section_id": "usage#change-speed-with-fast-ultrafast-and-slow", "quote": "Speed commands toggle provider service tiers for the current session without changing your saved settings."},
+        {"section_id": "usage#change-speed-with-fast-ultrafast-and-slow/anthropic-slow-mode", "quote": "On a Claude subscription, `/slow on` sets `providers.anthropic.slowMode: auto`. When your session hits its 5-hour limit and Anthropic offers a low-priority lane, omp switches to it automatically after any short wrap-up allowance."}
+      ]
+    },
+    {
+      "id": "H06",
+      "type": "hierarchical",
+      "question": "Which keys queue a follow-up message and pull the last queued message back into the prompt, and what are their remappable IDs?",
+      "gold": ["keybindings#prompt-box", "keybindings#prompt-box/send-and-steer"],
+      "evidence": [
+        {"section_id": "keybindings#prompt-box", "quote": "The **ID** column is the name you use to remap a shortcut. Rows marked *fixed* cannot be remapped."},
+        {"section_id": "keybindings#prompt-box/send-and-steer", "quote": "| `Ctrl+Q`, `Ctrl+Enter` | Queue a follow-up message. | `app.message.followUp` |"},
+        {"section_id": "keybindings#prompt-box/send-and-steer", "quote": "| `Alt+Up`, `Shift+Up` | Pull the last queued message back into the prompt. | `app.message.dequeue` |"}
+      ]
+    },
+    {
+      "id": "H07",
+      "type": "hierarchical",
+      "question": "When no browser is named, which browser does omp use, and how do you make the browser window visible?",
+      "gold": ["web#drive-a-browser", "web#drive-a-browser/know-which-browser-omp-uses", "web#drive-a-browser/watch-the-browser"],
+      "evidence": [
+        {"section_id": "web#drive-a-browser", "quote": "omp has no click-by-click browser tool. It writes a short script and runs it in a code cell, the same place it runs other JavaScript or Python. The script uses a built-in `browser` object, so one step can open a page, fill a form, wait for the result, and take a screenshot."},
+        {"section_id": "web#drive-a-browser/know-which-browser-omp-uses", "quote": "When you do not name a browser, omp uses the first of these that applies:"},
+        {"section_id": "web#drive-a-browser/know-which-browser-omp-uses", "quote": "| 1 | Your own Chrome, through the relay | `browser.relay` is on |"},
+        {"section_id": "web#drive-a-browser/watch-the-browser", "quote": "| `/browser visible` | Show the browser window |"}
+      ]
+    },
+    {
+      "id": "H08",
+      "type": "hierarchical",
+      "question": "What does goal mode do, and what happens when a goal hits its token budget?",
+      "gold": ["goal#goal-mode-goal-and-guided-goal", "goal#goal-mode-goal-and-guided-goal/token-budgets-and-completion"],
+      "evidence": [
+        {"section_id": "goal#goal-mode-goal-and-guided-goal", "quote": "Goal mode keeps omp working turn after turn toward a durable objective stored in the session. State the deliverables, verification checks, and boundaries up front, then add a token budget as a guardrail:"},
+        {"section_id": "goal#goal-mode-goal-and-guided-goal/token-budgets-and-completion", "quote": "When usage reaches the cap, status changes to `budget-limited` and omp sends one wrap-up turn summarizing progress and remaining work. Never treat `budget-limited`, a wrap-up reply, or an error as completion."}
+      ]
+    },
+    {
+      "id": "H09",
+      "type": "hierarchical",
+      "question": "How do you assign built-in roles in omp, and how can you override a role for a single launch without changing saved config?",
+      "gold": ["roles#assign-built-in-roles", "roles#assign-built-in-roles/override-roles-for-one-launch"],
+      "evidence": [
+        {"section_id": "roles#assign-built-in-roles", "quote": "Open `/model` (or press `Alt+M`) and open **Roles** to view both your explicit assignments and omp's automatic selections."},
+        {"section_id": "roles#assign-built-in-roles/override-roles-for-one-launch", "quote": "CLI flags and environment variables override roles for a single run without changing saved config:"},
+        {"section_id": "roles#assign-built-in-roles/override-roles-for-one-launch", "quote": "| `smol` | `--smol <selector>` | `PI_SMOL_MODEL` | Flag, then env, then config/auto |"}
+      ]
+    },
+    {
+      "id": "H10",
+      "type": "hierarchical",
+      "question": "How do `tools.approval` per-tool rules interact with the active approval mode, and how do ordered bash pattern rules decide which approval applies?",
+      "gold": ["approvals#set-per-tool-and-bash-rules", "approvals#set-per-tool-and-bash-rules/bash-command-patterns"],
+      "evidence": [
+        {"section_id": "approvals#set-per-tool-and-bash-rules", "quote": "`tools.approval` overrides the active mode for individual tools. Every entry is `allow`, `prompt`, or `deny`, and applies in **all** modes—so you can block dangerous tools in `yolo` or auto-allow a trusted tool in `write`:"},
+        {"section_id": "approvals#set-per-tool-and-bash-rules/bash-command-patterns", "quote": "Use ordered `bash.patterns` rules (first matching rule wins; `*` wildcards only) for fine-grained shell control:"}
+      ]
+    },
+    {
+      "id": "X01",
+      "type": "cross-reference",
+      "question": "A provider is using the wrong key even though several credentials are configured. Which credential wins in omp, and what is the full precedence order?",
+      "gold": ["secrets#which-credential-wins"],
+      "link_from": "providers#troubleshooting",
+      "evidence": [
+        {"section_id": "secrets#which-credential-wins", "quote": "When more than one credential exists for the same provider, omp picks the first match in this order:"},
+        {"section_id": "secrets#which-credential-wins", "quote": "| 4 | API key saved via `/login` | An interactive `/login` key beats environment variables. |"},
+        {"section_id": "secrets#which-credential-wins", "quote": "Because stored `/login` credentials outrank environment variables, exporting `ANTHROPIC_API_KEY` will **not** override an existing `/login anthropic` session."}
+      ]
+    },
+    {
+      "id": "X02",
+      "type": "cross-reference",
+      "question": "I hold multiple subscriptions on the same provider. How does omp rotate to the next healthy account after a rate limit, and how can I switch accounts before hitting a hard limit?",
+      "gold": ["usage#rotate-across-multiple-accounts"],
+      "link_from": "roles#configure-retry-fallback-chains",
+      "evidence": [
+        {"section_id": "usage#rotate-across-multiple-accounts", "quote": "rotates to the next healthy account when one hits a rate limit."},
+        {"section_id": "usage#rotate-across-multiple-accounts", "quote": "To switch accounts (and then configured fallback models) *before* hitting a hard limit, enable usage-aware fallback:"}
+      ]
+    },
+    {
+      "id": "X03",
+      "type": "cross-reference",
+      "question": "Instead of writing the RPC transport myself, which client libraries exist for the RPC protocol?",
+      "gold": ["rpc#use-a-client-library"],
+      "link_from": "sdk#choose-between-the-sdk-and-rpc",
+      "evidence": [
+        {"section_id": "rpc#use-a-client-library", "quote": "You do not have to write the transport yourself. These clients start the process, match responses to requests, handle large frames, and expose every command as a method."},
+        {"section_id": "rpc#use-a-client-library", "quote": "| TypeScript on Bun | `RpcClient` in `@oh-my-pi/pi-coding-agent` | `bun add @oh-my-pi/pi-coding-agent` |"},
+        {"section_id": "rpc#use-a-client-library", "quote": "| Python | `omp-rpc`, imported as `omp_rpc` | `sdk/python/omp-rpc` in the [omp repository](https://github.com/can1357/oh-my-pi) |"}
+      ]
+    },
+    {
+      "id": "X04",
+      "type": "cross-reference",
+      "question": "What built-in magic keywords can be typed in a prompt, and what does `ultrathink` do?",
+      "gold": ["prompt-templates#magic-keywords"],
+      "link_from": "extend#choose-a-mechanism",
+      "evidence": [
+        {"section_id": "prompt-templates#magic-keywords", "quote": "Type one of these words anywhere in a prompt. omp adds hidden instructions for that message, and the word stays visible in what you sent."},
+        {"section_id": "prompt-templates#magic-keywords", "quote": "| `ultrathink` | Asks for careful, step-by-step reasoning. With automatic thinking on, it also raises that turn to the highest level the model supports. |"}
+      ]
+    },
+    {
+      "id": "X05",
+      "type": "cross-reference",
+      "question": "How do I package an extension as a plugin that can bundle skills, commands, and `.mcp.json` MCP servers?",
+      "gold": ["extension-authoring#package-an-extension-as-a-plugin"],
+      "link_from": "mcp-authoring#ship-it",
+      "evidence": [
+        {"section_id": "extension-authoring#package-an-extension-as-a-plugin", "quote": "A plugin is a folder with a `package.json` that names its extension entry points:"},
+        {"section_id": "extension-authoring#package-an-extension-as-a-plugin", "quote": "The same folder can ship other content next to the code. omp picks up `skills/`, `commands/`, `agents/`, `rules/`, `prompts/`, `tools/`, `hooks/pre/` and `hooks/post/`, and a `.mcp.json` with MCP servers."}
+      ]
+    },
+    {
+      "id": "X06",
+      "type": "cross-reference",
+      "question": "How does omp drive a web page — does it use a click-by-click browser tool, or a script?",
+      "gold": ["web#drive-a-browser"],
+      "link_from": "computer#choose-browser-or-desktop-control",
+      "evidence": [
+        {"section_id": "web#drive-a-browser", "quote": "omp has no click-by-click browser tool. It writes a short script and runs it in a code cell, the same place it runs other JavaScript or Python. The script uses a built-in `browser` object, so one step can open a page, fill a form, wait for the result, and take a screenshot."}
+      ]
+    },
+    {
+      "id": "X07",
+      "type": "cross-reference",
+      "question": "How do I rewind to an earlier turn or branch a session?",
+      "gold": ["session-tree#rewind-a-transcript-rewind-or-branch"],
+      "link_from": "context#how-automatic-compaction-works",
+      "evidence": [
+        {"section_id": "session-tree#rewind-a-transcript-rewind-or-branch", "quote": "Run `/rewind` (or `/branch`), or press `Escape` twice with an empty composer. The rewind selector displays your branch with its real transcript cards so you can see exactly where things went sideways."}
+      ]
+    },
+    {
+      "id": "X08",
+      "type": "cross-reference",
+      "question": "How do I turn a built-in tool on or off permanently, or limit one session to only a few tools?",
+      "gold": ["tools#turn-a-tool-on-or-off"],
+      "link_from": "approvals#set-per-tool-and-bash-rules",
+      "evidence": [
+        {"section_id": "tools#turn-a-tool-on-or-off", "quote": "| Change a tool for good | Open `/settings`, go to **Tools**, and use the switches under **Available Tools**. Or set the key from the tables below: `omp config set github.enabled true`. |"},
+        {"section_id": "tools#turn-a-tool-on-or-off", "quote": "| Limit one session to a few tools | Start with `omp --tools read,grep,glob`. A tool that is off in settings stays off. |"}
+      ]
+    },
+    {
+      "id": "X09",
+      "type": "cross-reference",
+      "question": "When approving a plan, what are the choices for how much planning context carries into implementation?",
+      "gold": ["plan#review-and-approve-the-plan"],
+      "link_from": "best-practices#plan-before-large-changes",
+      "evidence": [
+        {"section_id": "plan#review-and-approve-the-plan", "quote": "Your approval choice controls how much planning context carries into implementation. It does not alter the approved plan itself."},
+        {"section_id": "plan#review-and-approve-the-plan", "quote": "| **Approve and execute** | Exits plan mode, starts a fresh session, and hands only the approved plan to the execution model. | The plan is self-contained and you want maximum context room for implementation. |"}
+      ]
+    },
+    {
+      "id": "X10",
+      "type": "cross-reference",
+      "question": "How do I set the reasoning/thinking budget for a model, and what are the ordinary effort levels?",
+      "gold": ["roles#set-thinking-effort"],
+      "link_from": "cli#launch-flags/models-and-thinking",
+      "evidence": [
+        {"section_id": "roles#set-thinking-effort", "quote": "For reasoning-capable models, set how much thinking budget omp requests with `/effort` or cycle through available levels with `Shift+Tab`:"},
+        {"section_id": "roles#set-thinking-effort", "quote": "Ordinary levels are `off`, `minimal`, `low`, `medium`, `high`, `xhigh`, `max`, and `auto`."}
+      ]
+    }
+  ]
+}
