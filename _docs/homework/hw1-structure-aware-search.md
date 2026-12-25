@@ -78,6 +78,17 @@ Fixed-size чанки → dense retrieval → top-k уникальных раз�
 - **Правило:** гиперпараметры (размер чанка, overlap, коэффициенты агрегации, пороги) не подбирать по итоговому тесту.
 - **Среда запуска:** аквариум — Windows 11 + WSL Ubuntu (x86_64, Python 3.12, RTX 5060 Ti); ssh заходит в Windows cmd, команды выполнять через `wsl -e bash -lc`; копии результатов держать и на плате.
 
+## Результаты (30 вопросов)
+
+Репозиторий: https://github.com/makrelbka/aisol-hw1 (private). Прогон на аквариуме (CPU): Python 3.12.3, torch 2.16.0+cpu, sentence-transformers 6.3.0.
+
+| Method | Hit@5 all | Hit@5 local | Hit@5 hierarchical | Hit@5 cross-reference | MRR@10 all | MRR@10 local | MRR@10 hierarchical | MRR@10 cross-reference |
+|---|---|---|---|---|---|---|---|---|
+| baseline | 0.933 | 0.900 | 0.900 | 1.000 | 0.654 | 0.553 | 0.650 | 0.758 |
+| structure-aware | 0.967 | 1.000 | 1.000 | 0.900 | 0.707 | 0.558 | 0.850 | 0.713 |
+
+Полные метрики и разбор: `results/metrics.json`, `results/rankings.json`, `analysis/error_analysis.md` в репозитории.
+
 ## Связанные материалы
 
 - [Конспект курса](../materials/ai-systems-konspekt.md) — лекции 2, 5, 6.
