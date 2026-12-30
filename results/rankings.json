@@ -1,0 +1,1366 @@
+{
+  "questions": [
+    {
+      "id": "HL01",
+      "type": "local",
+      "question": "What does a foreign key constraint require of values in the referencing column, and what does it maintain?",
+      "gold": [
+        "ddl-constraints-fk"
+      ],
+      "evidence": [
+        {
+          "section_id": "ddl-constraints-fk",
+          "quote": "A foreign key constraint specifies that the values in a column (or a group of columns) must match the values appearing in some row of another table."
+        },
+        {
+          "section_id": "ddl-constraints-fk",
+          "quote": "We say this maintains the referential integrity between two related tables."
+        }
+      ]
+    },
+    {
+      "id": "HL02",
+      "type": "local",
+      "question": "Can PostgreSQL insert more than one row in a single command, and must each inserted item be a complete row?",
+      "gold": [
+        "dml-insert"
+      ],
+      "evidence": [
+        {
+          "section_id": "dml-insert",
+          "quote": "Data is inserted one row at a time. You can also insert more than one row in a single command, but it is not possible to insert something that is not a complete row."
+        }
+      ]
+    },
+    {
+      "id": "HL03",
+      "type": "local",
+      "question": "How does UNION differ from UNION ALL, and what does INTERSECT return?",
+      "gold": [
+        "queries-union"
+      ],
+      "evidence": [
+        {
+          "section_id": "queries-union",
+          "quote": "UNION effectively appends the result of query2 to the result of query1 (although there is no guarantee that this is the order in which the rows are actually returned). Furthermore, it eliminates duplicate rows from its result, in the same way as DISTINCT, unless UNION ALL is used."
+        },
+        {
+          "section_id": "queries-union",
+          "quote": "INTERSECT returns all rows that are both in the result of query1 and in the result of query2."
+        }
+      ]
+    },
+    {
+      "id": "HL04",
+      "type": "local",
+      "question": "How do character varying(n) and character(n) store strings, and what happens when a longer string with only trailing spaces is inserted?",
+      "gold": [
+        "datatype-character"
+      ],
+      "evidence": [
+        {
+          "section_id": "datatype-character",
+          "quote": "SQL defines two primary character types: character varying(n) and character(n), where n is a positive integer."
+        },
+        {
+          "section_id": "datatype-character",
+          "quote": "Both of these types can store strings up to n characters (not bytes) in length."
+        },
+        {
+          "section_id": "datatype-character",
+          "quote": "An attempt to store a longer string into a column of these types will result in an error, unless the excess characters are all spaces, in which case the string will be truncated to the maximum length."
+        }
+      ]
+    },
+    {
+      "id": "HL05",
+      "type": "local",
+      "question": "Which data types do operators accepting numeric_type apply to, and what result type do they return unless noted otherwise?",
+      "gold": [
+        "functions-math"
+      ],
+      "evidence": [
+        {
+          "section_id": "functions-math",
+          "quote": "Unless otherwise noted, operators shown as accepting numeric_type are available for all the types smallint, integer, bigint, numeric, real, and double precision."
+        },
+        {
+          "section_id": "functions-math",
+          "quote": "Except where noted, each form of an operator returns the same data type as its argument(s)."
+        }
+      ]
+    },
+    {
+      "id": "HL06",
+      "type": "local",
+      "question": "Which index types support multicolumn indexes, and how many columns can an index have?",
+      "gold": [
+        "indexes-multicolumn"
+      ],
+      "evidence": [
+        {
+          "section_id": "indexes-multicolumn",
+          "quote": "Currently, only the B-tree, GiST, GIN, and BRIN index types support multiple-key-column indexes."
+        },
+        {
+          "section_id": "indexes-multicolumn",
+          "quote": "Indexes can have up to 32 columns, including INCLUDE columns."
+        }
+      ]
+    },
+    {
+      "id": "HL07",
+      "type": "local",
+      "question": "Which psql commands show text search configuration objects, and what does the + modifier do?",
+      "gold": [
+        "textsearch-psql"
+      ],
+      "evidence": [
+        {
+          "section_id": "textsearch-psql",
+          "quote": "Information about text search configuration objects can be obtained in psql using a set of commands: \\dF{d,p,t}+ PATTERN"
+        },
+        {
+          "section_id": "textsearch-psql",
+          "quote": "An optional + produces more details."
+        }
+      ]
+    },
+    {
+      "id": "HL08",
+      "type": "local",
+      "question": "How many configuration files are stored in the cluster's data directory by default, and which parameter specifies the main server configuration file?",
+      "gold": [
+        "runtime-config-file-locations"
+      ],
+      "evidence": [
+        {
+          "section_id": "runtime-config-file-locations",
+          "quote": "By default, all four configuration files are stored in the database cluster's data directory."
+        },
+        {
+          "section_id": "runtime-config-file-locations",
+          "quote": "config_file (string) Specifies the main server configuration file"
+        }
+      ]
+    },
+    {
+      "id": "HL09",
+      "type": "local",
+      "question": "What is the idea behind an SQL dump, and what command writes it to standard output?",
+      "gold": [
+        "backup-dump"
+      ],
+      "evidence": [
+        {
+          "section_id": "backup-dump",
+          "quote": "The idea behind this dump method is to generate a file with SQL commands that, when fed back to the server, will recreate the database in the same state as it was at the time of the dump."
+        },
+        {
+          "section_id": "backup-dump",
+          "quote": "The basic usage of this command is: pg_dump dbname > dumpfile"
+        }
+      ]
+    },
+    {
+      "id": "HL10",
+      "type": "local",
+      "question": "What is a publication, and which objects can a publication currently contain?",
+      "gold": [
+        "logical-replication-publication"
+      ],
+      "evidence": [
+        {
+          "section_id": "logical-replication-publication",
+          "quote": "A publication is a set of changes generated from a table, a group of tables or the current state of all sequences, and might also be described as a change set or replication set."
+        },
+        {
+          "section_id": "logical-replication-publication",
+          "quote": "Publications may currently only contain tables or sequences."
+        }
+      ]
+    },
+    {
+      "id": "HH01",
+      "type": "hierarchical",
+      "question": "What is a schema, and how does PostgreSQL resolve an unqualified table name using the search path?",
+      "gold": [
+        "ddl-schemas",
+        "ddl-schemas-path"
+      ],
+      "evidence": [
+        {
+          "section_id": "ddl-schemas",
+          "quote": "A database contains one or more named schemas, which in turn contain tables."
+        },
+        {
+          "section_id": "ddl-schemas",
+          "quote": "Schemas also contain other kinds of named objects, including data types, functions, and operators."
+        },
+        {
+          "section_id": "ddl-schemas-path",
+          "quote": "The system determines which table is meant by following a search path, which is a list of schemas to look in."
+        },
+        {
+          "section_id": "ddl-schemas-path",
+          "quote": "The first matching table in the search path is taken to be the one wanted."
+        }
+      ]
+    },
+    {
+      "id": "HH02",
+      "type": "hierarchical",
+      "question": "What does the select list determine, and what does the simplest select list `*` do?",
+      "gold": [
+        "queries-select-lists",
+        "queries-select-list-items"
+      ],
+      "evidence": [
+        {
+          "section_id": "queries-select-lists",
+          "quote": "The select list determines which columns of the intermediate table are actually output."
+        },
+        {
+          "section_id": "queries-select-list-items",
+          "quote": "The simplest kind of select list is * which emits all columns that the table expression produces."
+        }
+      ]
+    },
+    {
+      "id": "HH03",
+      "type": "hierarchical",
+      "question": "What are text search dictionaries used for, and why are stop words ignored?",
+      "gold": [
+        "textsearch-dictionaries",
+        "textsearch-stopwords"
+      ],
+      "evidence": [
+        {
+          "section_id": "textsearch-dictionaries",
+          "quote": "Dictionaries are used to eliminate words that should not be considered in a search (stop words), and to normalize words so that different derived forms of the same word will match."
+        },
+        {
+          "section_id": "textsearch-dictionaries",
+          "quote": "A successfully normalized word is called a lexeme."
+        },
+        {
+          "section_id": "textsearch-stopwords",
+          "quote": "Stop words are words that are very common, appear in almost every document, and have no discrimination value."
+        },
+        {
+          "section_id": "textsearch-stopwords",
+          "quote": "Therefore, they can be ignored in the context of full text searching."
+        }
+      ]
+    },
+    {
+      "id": "HH04",
+      "type": "hierarchical",
+      "question": "What does the date/time functions section cover, and how does EXTRACT obtain a subfield from a value?",
+      "gold": [
+        "functions-datetime",
+        "functions-datetime-extract"
+      ],
+      "evidence": [
+        {
+          "section_id": "functions-datetime",
+          "quote": "shows the available functions for date/time value processing, with details appearing in the following subsections."
+        },
+        {
+          "section_id": "functions-datetime-extract",
+          "quote": "The extract function retrieves subfields such as year or hour from date/time values."
+        },
+        {
+          "section_id": "functions-datetime-extract",
+          "quote": "source must be a value expression of type timestamp, date, time, or interval."
+        }
+      ]
+    },
+    {
+      "id": "HH05",
+      "type": "hierarchical",
+      "question": "What does PostgreSQL's cumulative statistics system collect, and what does the pg_stat_database view show?",
+      "gold": [
+        "monitoring-stats",
+        "monitoring-pg-stat-database-view"
+      ],
+      "evidence": [
+        {
+          "section_id": "monitoring-stats",
+          "quote": "PostgreSQL's cumulative statistics system supports collection and reporting of information about server activity."
+        },
+        {
+          "section_id": "monitoring-stats",
+          "quote": "Presently, accesses to tables and indexes in both disk-block and individual-row terms are counted."
+        },
+        {
+          "section_id": "monitoring-pg-stat-database-view",
+          "quote": "The pg_stat_database view will contain one row for each database in the cluster, plus one for shared objects, showing database-wide statistics."
+        }
+      ]
+    },
+    {
+      "id": "HH06",
+      "type": "hierarchical",
+      "question": "What is a subscription in logical replication, and how are its replication slots created and dropped?",
+      "gold": [
+        "logical-replication-subscription",
+        "logical-replication-subscription-slot"
+      ],
+      "evidence": [
+        {
+          "section_id": "logical-replication-subscription",
+          "quote": "A subscription is the downstream side of logical replication."
+        },
+        {
+          "section_id": "logical-replication-subscription",
+          "quote": "A subscription defines the connection to another database and the set of publications (one or more) to which it wants to subscribe."
+        },
+        {
+          "section_id": "logical-replication-subscription-slot",
+          "quote": "As mentioned earlier, each (active) subscription uses a logical replication slot on the remote (publishing) side."
+        },
+        {
+          "section_id": "logical-replication-subscription-slot",
+          "quote": "Normally, the remote logical replication slot is created automatically when the subscription is created using CREATE SUBSCRIPTION and it is dropped automatically when the subscription is dropped using DROP SUBSCRIPTION."
+        }
+      ]
+    },
+    {
+      "id": "HH07",
+      "type": "hierarchical",
+      "question": "What does continuous archiving combine for point-in-time recovery, and into what files does PostgreSQL divide its WAL records?",
+      "gold": [
+        "continuous-archiving",
+        "backup-archiving-wal"
+      ],
+      "evidence": [
+        {
+          "section_id": "continuous-archiving",
+          "quote": "However, the existence of the log makes it possible to use a third strategy for backing up databases: we can combine a file-system-level backup with backup of the WAL files."
+        },
+        {
+          "section_id": "continuous-archiving",
+          "quote": "If recovery is needed, we restore the file system backup and then replay from the backed-up WAL files to bring the system to a current state."
+        },
+        {
+          "section_id": "backup-archiving-wal",
+          "quote": "In an abstract sense, a running PostgreSQL system produces an indefinitely long sequence of WAL records."
+        },
+        {
+          "section_id": "backup-archiving-wal",
+          "quote": "The system physically divides this sequence into WAL segment files, which are normally 16MB apiece (although the segment size can be altered during initdb)."
+        }
+      ]
+    },
+    {
+      "id": "HH08",
+      "type": "hierarchical",
+      "question": "How can the PostgreSQL server be started manually, and what should you check when it fails to start?",
+      "gold": [
+        "server-start",
+        "server-start-failures"
+      ],
+      "evidence": [
+        {
+          "section_id": "server-start",
+          "quote": "The bare-bones way to start the server manually is just to invoke postgres directly, specifying the location of the data directory with the -D option, for example:"
+        },
+        {
+          "section_id": "server-start-failures",
+          "quote": "There are several common reasons the server might fail to start."
+        },
+        {
+          "section_id": "server-start-failures",
+          "quote": "Check the server's log file, or start it by hand (without redirecting standard output or standard error) and see what error messages appear."
+        }
+      ]
+    },
+    {
+      "id": "HH09",
+      "type": "hierarchical",
+      "question": "What is warm standby/log shipping, and what should happen when the primary server fails?",
+      "gold": [
+        "warm-standby",
+        "warm-standby-failover"
+      ],
+      "evidence": [
+        {
+          "section_id": "warm-standby",
+          "quote": "Continuous archiving can be used to create a high availability (HA) cluster configuration with one or more standby servers ready to take over operations if the primary server fails."
+        },
+        {
+          "section_id": "warm-standby",
+          "quote": "This capability is widely referred to as warm standby or log shipping."
+        },
+        {
+          "section_id": "warm-standby-failover",
+          "quote": "If the primary server fails then the standby server should begin failover procedures."
+        },
+        {
+          "section_id": "warm-standby-failover",
+          "quote": "If the standby server fails then no failover need take place."
+        }
+      ]
+    },
+    {
+      "id": "HH10",
+      "type": "hierarchical",
+      "question": "What does PostgreSQL's SQL/JSON support include, and what is a SQL/JSON path expression?",
+      "gold": [
+        "functions-json",
+        "functions-sqljson-path"
+      ],
+      "evidence": [
+        {
+          "section_id": "functions-json",
+          "quote": "PostgreSQL implements the SQL/JSON data model."
+        },
+        {
+          "section_id": "functions-json",
+          "quote": "SQL/JSON allows you to handle JSON data alongside regular SQL data, with transaction support"
+        },
+        {
+          "section_id": "functions-sqljson-path",
+          "quote": "SQL/JSON path expressions specify item(s) to be retrieved from a JSON value, similarly to XPath expressions used for access to XML content."
+        },
+        {
+          "section_id": "functions-sqljson-path",
+          "quote": "In PostgreSQL, path expressions are implemented as the jsonpath data type"
+        },
+        {
+          "section_id": "functions-sqljson-path",
+          "quote": "JSON query functions and operators pass the provided path expression to the path engine for evaluation."
+        }
+      ]
+    },
+    {
+      "id": "HC01",
+      "type": "cross-reference",
+      "question": "What does a reference to a table name or alias in a query mean for composite types?",
+      "gold": [
+        "rowtypes-usage"
+      ],
+      "link_from": "sql-expressions-function-calls",
+      "evidence": [
+        {
+          "section_id": "rowtypes-usage",
+          "quote": "In PostgreSQL, a reference to a table name (or alias) in a query is effectively a reference to the composite value of the table's current row."
+        },
+        {
+          "section_id": "rowtypes-usage",
+          "quote": "For example, if we had a table inventory_item as shown above, we could write: SELECT c FROM inventory_item c;"
+        }
+      ]
+    },
+    {
+      "id": "HC02",
+      "type": "cross-reference",
+      "question": "What is a join query, and how does it pair rows from two tables?",
+      "gold": [
+        "tutorial-join"
+      ],
+      "link_from": "tutorial-views",
+      "evidence": [
+        {
+          "section_id": "tutorial-join",
+          "quote": "Queries that access multiple tables (or multiple instances of the same table) at one time are called join queries."
+        },
+        {
+          "section_id": "tutorial-join",
+          "quote": "They combine rows from one table with rows from a second table, with an expression specifying which rows are to be paired."
+        }
+      ]
+    },
+    {
+      "id": "HC03",
+      "type": "cross-reference",
+      "question": "What is streaming replication, and how does it differ from file-based log shipping?",
+      "gold": [
+        "streaming-replication"
+      ],
+      "link_from": "functions-replication",
+      "evidence": [
+        {
+          "section_id": "streaming-replication",
+          "quote": "Streaming replication allows a standby server to stay more up-to-date than is possible with file-based log shipping."
+        },
+        {
+          "section_id": "streaming-replication",
+          "quote": "The standby connects to the primary, which streams WAL records to the standby as they're generated, without waiting for the WAL file to be filled."
+        },
+        {
+          "section_id": "streaming-replication",
+          "quote": "Streaming replication is asynchronous by default"
+        }
+      ]
+    },
+    {
+      "id": "HC04",
+      "type": "cross-reference",
+      "question": "What are the planner method configuration parameters for, and what better alternatives does the section suggest?",
+      "gold": [
+        "runtime-config-query-enable"
+      ],
+      "link_from": "indexes-examine",
+      "evidence": [
+        {
+          "section_id": "runtime-config-query-enable",
+          "quote": "These configuration parameters provide a crude method of influencing the query plans chosen by the query optimizer."
+        },
+        {
+          "section_id": "runtime-config-query-enable",
+          "quote": "If the default plan chosen by the optimizer for a particular query is not optimal, a temporary solution is to use one of these configuration parameters to force the optimizer to choose a different plan."
+        },
+        {
+          "section_id": "runtime-config-query-enable",
+          "quote": "Better ways to improve the quality of the plans chosen by the optimizer include adjusting the planner cost constants"
+        }
+      ]
+    },
+    {
+      "id": "HC05",
+      "type": "cross-reference",
+      "question": "How does LDAP authentication validate a user, and how many modes can it operate in?",
+      "gold": [
+        "auth-ldap"
+      ],
+      "link_from": "configure-options-features",
+      "evidence": [
+        {
+          "section_id": "auth-ldap",
+          "quote": "This authentication method operates similarly to password except that it uses LDAP as the password verification method."
+        },
+        {
+          "section_id": "auth-ldap",
+          "quote": "LDAP is used only to validate the user name/password pairs."
+        },
+        {
+          "section_id": "auth-ldap",
+          "quote": "LDAP authentication can operate in two modes."
+        }
+      ]
+    },
+    {
+      "id": "HC06",
+      "type": "cross-reference",
+      "question": "What does asynchronous commit allow, and what risk does it accept?",
+      "gold": [
+        "wal-async-commit"
+      ],
+      "link_from": "runtime-config-wal-settings",
+      "evidence": [
+        {
+          "section_id": "wal-async-commit",
+          "quote": "Asynchronous commit is an option that allows transactions to complete more quickly, at the cost that the most recent transactions may be lost if the database should crash."
+        },
+        {
+          "section_id": "wal-async-commit",
+          "quote": "In many applications this is an acceptable trade-off."
+        }
+      ]
+    },
+    {
+      "id": "HC07",
+      "type": "cross-reference",
+      "question": "What does synchronous replication guarantee, and what is 2-safe replication?",
+      "gold": [
+        "synchronous-replication"
+      ],
+      "link_from": "runtime-config-replication-primary",
+      "evidence": [
+        {
+          "section_id": "synchronous-replication",
+          "quote": "Synchronous replication offers the ability to confirm that all changes made by a transaction have been transferred to one or more synchronous standby servers."
+        },
+        {
+          "section_id": "synchronous-replication",
+          "quote": "This level of protection is referred to as 2-safe replication in computer science theory, and group-1-safe (group-safe and 1-safe) when synchronous_commit is set to remote_write."
+        }
+      ]
+    },
+    {
+      "id": "HC08",
+      "type": "cross-reference",
+      "question": "What are row security policies, and how is row security enabled on a table?",
+      "gold": [
+        "ddl-rowsecurity"
+      ],
+      "link_from": "logical-replication-conflicts",
+      "evidence": [
+        {
+          "section_id": "ddl-rowsecurity",
+          "quote": "tables can have row security policies that restrict, on a per-user basis, which rows can be returned by normal queries or inserted, updated, or deleted by data modification commands."
+        },
+        {
+          "section_id": "ddl-rowsecurity",
+          "quote": "When row security is enabled on a table (with ALTER TABLE ... ENABLE ROW LEVEL SECURITY), all normal access to the table for selecting rows or modifying rows must be allowed by a row security policy."
+        }
+      ]
+    },
+    {
+      "id": "HC09",
+      "type": "cross-reference",
+      "question": "What are the four transaction isolation levels, and how are the three weaker ones defined?",
+      "gold": [
+        "transaction-iso"
+      ],
+      "link_from": "hot-standby-users",
+      "evidence": [
+        {
+          "section_id": "transaction-iso",
+          "quote": "The SQL standard defines four levels of transaction isolation."
+        },
+        {
+          "section_id": "transaction-iso",
+          "quote": "The other three levels are defined in terms of phenomena, resulting from interaction between concurrent transactions, which must not occur at each level."
+        }
+      ]
+    },
+    {
+      "id": "HC10",
+      "type": "cross-reference",
+      "question": "What are planner cost constants measured in, and why doesn't their absolute scale matter?",
+      "gold": [
+        "runtime-config-query-constants"
+      ],
+      "link_from": "using-explain-basics",
+      "evidence": [
+        {
+          "section_id": "runtime-config-query-constants",
+          "quote": "The cost variables described in this section are measured on an arbitrary scale."
+        },
+        {
+          "section_id": "runtime-config-query-constants",
+          "quote": "Only their relative values matter, hence scaling them all up or down by the same factor will result in no change in the planner's choices."
+        }
+      ]
+    }
+  ],
+  "rankings": {
+    "baseline": {
+      "HL01": [
+        "ddl-constraints-fk",
+        "ddl-constraints-exclusion",
+        "ddl-rowsecurity",
+        "contrib-spi-refint",
+        "infoschema-referential-constraints",
+        "ddl-constraints-check-constraints",
+        "functions-info-catalog",
+        "populate-rm-fkeys",
+        "infoschema-constraint-column-usage",
+        "infoschema-constraint-table-usage"
+      ],
+      "HL02": [
+        "populate-copy-from",
+        "explicit-joins",
+        "xfunc-sql-functions-returning-set",
+        "indexes-unique",
+        "rules-update-views",
+        "ddl-constraints-check-constraints",
+        "dml-insert",
+        "indexes-bitmap-scans",
+        "populate-rm-fkeys",
+        "pgstatstatements-pg-stat-statements"
+      ],
+      "HL03": [
+        "queries-union",
+        "queries-distinct",
+        "typeconv-union-case",
+        "typeconv-select",
+        "gist-extensibility",
+        "queries-values",
+        "intagg-samples",
+        "functions-datetime-extract",
+        "xoper-restrict",
+        "functions-subquery-exists"
+      ],
+      "HL04": [
+        "datatype-character",
+        "protocol-message-types",
+        "datatype-bit",
+        "json-indexing",
+        "functions-string",
+        "xtypes",
+        "ecpg-char",
+        "limits",
+        "nls-translator-concepts",
+        "nls-guidelines"
+      ],
+      "HL05": [
+        "functions-math",
+        "functions-greatest-least",
+        "functions-comparison",
+        "btree-support-funcs",
+        "datatype-numeric-decimal",
+        "sql-syntax-constants-generic",
+        "datatype-float",
+        "infoschema-columns",
+        "indexes-opclass",
+        "xfunc-c-polymorphic"
+      ],
+      "HL06": [
+        "indexes-bitmap-scans",
+        "indexes-multicolumn",
+        "index-api",
+        "indexes-ordering",
+        "indexes-types-btree",
+        "indexes-unique",
+        "indexam",
+        "ddl-basics",
+        "indexes-index-only-scans",
+        "bloom"
+      ],
+      "HL07": [
+        "textsearch-intro-configurations",
+        "textsearch-psql",
+        "textsearch-configuration-testing",
+        "textsearch-parsing-queries",
+        "catalog-pg-ts-config",
+        "textsearch-tables-search",
+        "functions-textsearch",
+        "textsearch-configuration",
+        "textsearch-update-triggers",
+        "catalog-pg-ts-dict"
+      ],
+      "HL08": [
+        "runtime-config-file-locations",
+        "config-includes",
+        "config-setting-configuration-file",
+        "runtime-config-logging-where",
+        "storage-file-layout",
+        "auth-username-maps",
+        "runtime-config-connection-settings",
+        "runtime-config-wal-archiving",
+        "runtime-config-resource-memory",
+        "backup-incremental-backup"
+      ],
+      "HL09": [
+        "backup-dump",
+        "continuous-archiving",
+        "extend-extensions-config-tables",
+        "backup-dump-all",
+        "infoschema-columns",
+        "populate-pg-dump",
+        "ddl-constraints-not-null",
+        "querytree",
+        "backup-timelines",
+        "populate-pitr"
+      ],
+      "HL10": [
+        "logical-replication-publication",
+        "catalog-pg-proc",
+        "catalog-pg-publication",
+        "logical-replication-row-filter-examples",
+        "logical-replication-row-filter-combining",
+        "logical-replication-col-list-examples",
+        "logical-replication-security",
+        "catalog-pg-publication-rel",
+        "ddl-priv",
+        "logical-replication-subscription-examples"
+      ],
+      "HH01": [
+        "ddl-schemas-path",
+        "ddl-schemas-catalog",
+        "ddl-schemas-create",
+        "information-schema",
+        "ddl-schemas-patterns",
+        "runtime-config-client-statement",
+        "ddl-schemas-priv",
+        "extend-extensions-relocation",
+        "datatype-oid",
+        "libpq-connect"
+      ],
+      "HH02": [
+        "queries-overview",
+        "queries-select-list-items",
+        "using-explain-basics",
+        "functions-subquery-exists",
+        "querytree",
+        "spi-examples",
+        "sql-syntax-collate-exprs",
+        "mcv-lists",
+        "tutorial-select",
+        "multibyte-setting"
+      ],
+      "HH03": [
+        "textsearch-stopwords",
+        "textsearch-dictionaries",
+        "textsearch-intro",
+        "textsearch-configuration-testing",
+        "textsearch-thesaurus",
+        "textsearch-dictionary-testing",
+        "textsearch-simple-dictionary",
+        "textsearch-parser-testing",
+        "textsearch-snowball-dictionary",
+        "textsearch-intro-configurations"
+      ],
+      "HH04": [
+        "functions-datetime-extract",
+        "functions-datetime",
+        "rangetypes-defining",
+        "xfunc-sql-composite-functions",
+        "pltcl-subtransactions",
+        "ecpg-named-descriptors",
+        "tablefunc-functions-crosstab-text-2",
+        "datatype-interval-input",
+        "ecpg-informix-functions",
+        "datetime-input-rules"
+      ],
+      "HH05": [
+        "monitoring-stats-views",
+        "monitoring-stats-setup",
+        "monitoring-ps",
+        "glossary",
+        "xfunc-addin-custom-cumulative-statistics",
+        "planner-stats-extended",
+        "planner-stats-single-column",
+        "views",
+        "storage-file-layout",
+        "monitoring-pg-stat-wal-view"
+      ],
+      "HH06": [
+        "logical-replication-subscription-slot",
+        "logical-replication-subscription-examples-deferred-slot",
+        "logical-replication-subscription-examples",
+        "logicaldecoding-replication-slots",
+        "logical-replication-failover",
+        "logical-replication",
+        "logical-replication-config-subscriber",
+        "logicaldecoding-explanation-log-dec",
+        "logical-replication-subscription",
+        "logicaldecoding-explanation-exported-snapshots"
+      ],
+      "HH07": [
+        "continuous-archiving",
+        "backup-archiving-wal",
+        "backup-file",
+        "runtime-config-wal-archiving",
+        "runtime-config-error-handling",
+        "backup-timelines",
+        "populate-pitr",
+        "runtime-config-replication-standby",
+        "backup-pitr-recovery",
+        "warm-standby"
+      ],
+      "HH08": [
+        "server-start",
+        "monitoring-ps",
+        "bgworker",
+        "locale-problems",
+        "runtime-config-error-handling",
+        "tutorial-createdb",
+        "runtime-config-resource-memory",
+        "wal-reliability",
+        "protocol-replication",
+        "postgres-user"
+      ],
+      "HH09": [
+        "warm-standby",
+        "warm-standby-failover",
+        "hot-standby-admin",
+        "logicaldecoding-replication-slots",
+        "hot-standby-caveats",
+        "streaming-replication",
+        "standby-planning",
+        "different-replication-solutions",
+        "high-availability",
+        "synchronous-replication-config"
+      ],
+      "HH10": [
+        "datatype-jsonpath",
+        "functions-json",
+        "functions-sqljson-path",
+        "functions-sqljson-check-expressions",
+        "functions-sqljson-table",
+        "datatype-json-transforms",
+        "jsonpath-regular-expressions",
+        "datatype-json",
+        "typeconv-overview",
+        "sql-syntax-operators"
+      ],
+      "HC01": [
+        "rowtypes-usage",
+        "queries-tablefunctions",
+        "queries-subqueries",
+        "pgplanadvice-targets",
+        "queries-join",
+        "rowtypes-accessing",
+        "queries-table-aliases",
+        "queries-table-expressions",
+        "rowtypes-declaring",
+        "field-selection"
+      ],
+      "HC02": [
+        "tutorial-join",
+        "planner-optimizer-generating-possible-plans",
+        "queries-join",
+        "tutorial-select",
+        "explicit-joins",
+        "intagg-samples",
+        "queries-with-cte-materialization",
+        "queries-table-aliases",
+        "spi-examples",
+        "querytree"
+      ],
+      "HC03": [
+        "streaming-replication",
+        "warm-standby",
+        "different-replication-solutions",
+        "warm-standby-failover",
+        "logicaldecoding-replication-slots",
+        "runtime-config-replication",
+        "standby-server-operation",
+        "logical-replication",
+        "runtime-config-developer",
+        "logical-replication-restrictions"
+      ],
+      "HC04": [
+        "runtime-config-query-enable",
+        "geqo-future",
+        "runtime-config-query-other",
+        "explicit-joins",
+        "runtime-config-query-constants",
+        "using-explain-basics",
+        "ddl-partition-pruning",
+        "pgplanadvice",
+        "indexes-multicolumn",
+        "jit-decision"
+      ],
+      "HC05": [
+        "auth-ldap",
+        "oauth-validator-design-usermap-delegation",
+        "oauth-validator-design-guidelines",
+        "oauth-validator-design-responsibilities",
+        "oauth-validators",
+        "oauth-validator-hba-example-usage",
+        "isn-configuration-parameters",
+        "auth-bsd",
+        "protocol-replication",
+        "query-path"
+      ],
+      "HC06": [
+        "wal-async-commit",
+        "wal-intro",
+        "runtime-config-wal-settings",
+        "synchronous-replication",
+        "bgworker",
+        "synchronous-replication-config",
+        "different-replication-solutions",
+        "wal-configuration",
+        "postgres-fdw-options-asynchronous-execution",
+        "libpq-pipeline-errors"
+      ],
+      "HC07": [
+        "synchronous-replication",
+        "synchronous-replication-performance",
+        "logical-replication",
+        "different-replication-solutions",
+        "runtime-config-replication-primary",
+        "synchronous-replication-config",
+        "synchronous-replication-multiple-standbys",
+        "non-serializable-consistency",
+        "logical-replication-snapshot",
+        "runtime-config-replication-standby"
+      ],
+      "HC08": [
+        "ddl-rowsecurity",
+        "ddl-priv",
+        "runtime-config-client-statement",
+        "predefined-roles",
+        "ddl-basics",
+        "catalog-pg-policy",
+        "rules-privileges",
+        "ddl-inherit",
+        "role-removal",
+        "view-pg-matviews"
+      ],
+      "HC09": [
+        "mvcc-intro",
+        "xact-serializable",
+        "xact-repeatable-read",
+        "transaction-iso",
+        "hot-standby-caveats",
+        "runtime-config-client-statement",
+        "applevel-consistency",
+        "postgres-fdw-transaction-management",
+        "mvcc-caveats",
+        "vacuum-for-wraparound"
+      ],
+      "HC10": [
+        "using-explain-caveats",
+        "runtime-config-query-constants",
+        "xoper-restrict",
+        "index-cost-estimation",
+        "xfunc-optimization",
+        "planner-stats-single-column",
+        "using-explain-analyze",
+        "runtime-config-query-enable",
+        "using-explain-basics",
+        "seg-rationale"
+      ]
+    },
+    "tree": {
+      "HL01": [
+        "ddl-constraints-fk",
+        "catalog-pg-constraint",
+        "contrib-spi-refint",
+        "ddl-application-time-foreign-keys",
+        "fdw-planning",
+        "ddl-constraints-check-constraints",
+        "ddl-priv",
+        "infoschema-key-column-usage",
+        "fdw-callbacks-scan",
+        "glossary"
+      ],
+      "HL02": [
+        "plpgsql-statements-sql-onerow",
+        "ddl-constraints-check-constraints",
+        "xfunc-sql-functions-returning-set",
+        "dml-insert",
+        "indexes-index-only-scans",
+        "rowtypes-usage",
+        "index-unique-checks",
+        "plpgsql-plan-caching",
+        "rules-views-non-select",
+        "extend-extensions"
+      ],
+      "HL03": [
+        "queries-union",
+        "typeconv-union-case",
+        "gist-extensibility",
+        "functions-datetime-extract",
+        "ecpg-named-descriptors",
+        "using-explain-basics",
+        "gin-extensibility",
+        "queries-with-cycle",
+        "queries-join",
+        "functions-range"
+      ],
+      "HL04": [
+        "datatype-character",
+        "functions-string",
+        "rules-update-views",
+        "nls-guidelines",
+        "ecpg-informix-functions",
+        "xfunc-c-v1-call-conv",
+        "sql-syntax-identifiers",
+        "protocol-message-types",
+        "textsearch-configuration-testing",
+        "libpq-exec-escape-string"
+      ],
+      "HL05": [
+        "functions-math",
+        "functions-comparison",
+        "datatype-numeric",
+        "btree-support-funcs",
+        "datatype-numeric-decimal",
+        "xoper-restrict",
+        "datatype-float",
+        "gist-extensibility",
+        "btree-behavior",
+        "functions-xml-processing-xmltable"
+      ],
+      "HL06": [
+        "indexes-multicolumn",
+        "indexes-bitmap-scans",
+        "index-api",
+        "indexes-index-only-scans",
+        "catalog-pg-index",
+        "indexam",
+        "bloom-examples",
+        "index-unique-checks",
+        "xindex-opclass-features",
+        "hash-intro"
+      ],
+      "HL07": [
+        "textsearch-intro-configurations",
+        "textsearch-parsing-queries",
+        "textsearch-psql",
+        "functions-textsearch",
+        "textsearch-configuration",
+        "config-setting-sql",
+        "textsearch-configuration-testing",
+        "textsearch-headline",
+        "extend-extensions-config-tables",
+        "plpgsql-statements-general-sql"
+      ],
+      "HL08": [
+        "runtime-config-file-locations",
+        "config-setting-configuration-file",
+        "config-includes",
+        "backup-archiving-wal",
+        "runtime-config-logging-where",
+        "storage-file-layout",
+        "creating-cluster",
+        "runtime-config-connection-ssl",
+        "runtime-config-connection-settings",
+        "runtime-config-resource-memory"
+      ],
+      "HL09": [
+        "backup-dump",
+        "extend-extensions-config-tables",
+        "backup-dump-large",
+        "backup-dump-restore",
+        "arrays-accessing",
+        "backup-dump-all",
+        "continuous-archiving",
+        "extend-extensions",
+        "querytree",
+        "hot-standby-admin"
+      ],
+      "HL10": [
+        "logical-replication-publication",
+        "logical-replication-row-filter-examples",
+        "catalog-pg-publication",
+        "ddl-priv",
+        "logical-replication-subscription-examples",
+        "sepgsql-features-controlled-obj-classes",
+        "logical-replication-security",
+        "lo-implementation",
+        "logical-replication-col-list-examples",
+        "glossary"
+      ],
+      "HH01": [
+        "ddl-schemas-path",
+        "ddl-schemas-patterns",
+        "runtime-config-client-statement",
+        "extend-extensions-relocation",
+        "datatype-oid",
+        "infoschema-columns",
+        "storage-file-layout",
+        "ddl-constraints-check-constraints",
+        "glossary",
+        "indexes-partial"
+      ],
+      "HH02": [
+        "queries-overview",
+        "querytree",
+        "tutorial-select",
+        "tutorial-agg",
+        "rules-select",
+        "row-estimation-examples",
+        "queries-select-list-items",
+        "rules-update-views",
+        "ecpg-retrieving",
+        "queries-join"
+      ],
+      "HH03": [
+        "textsearch-dictionaries",
+        "textsearch-configuration-testing",
+        "textsearch-intro",
+        "functions-textsearch",
+        "textsearch-thesaurus",
+        "textsearch-parsing-queries",
+        "textsearch-indexes",
+        "textsearch-simple-dictionary",
+        "textsearch-matching",
+        "textsearch-stopwords"
+      ],
+      "HH04": [
+        "functions-datetime-extract",
+        "functions-datetime",
+        "rowtypes-accessing",
+        "ecpg-informix-functions",
+        "xml2-xpath-table",
+        "tablefunc-functions-crosstab-text-2",
+        "ecpg-named-descriptors",
+        "rowtypes-usage",
+        "gin-extensibility",
+        "ecpg-informix-constants"
+      ],
+      "HH05": [
+        "monitoring-stats-views",
+        "monitoring-stats-setup",
+        "monitoring-stats-functions",
+        "xfunc-addin-custom-cumulative-statistics",
+        "glossary",
+        "runtime-config-cumulative-statistics",
+        "catalog-pg-statistic",
+        "monitoring-stats",
+        "monitoring-pg-stat-database-view",
+        "storage-file-layout"
+      ],
+      "HH06": [
+        "logical-replication-subscription",
+        "logical-replication-subscription-slot",
+        "logicaldecoding-replication-slots",
+        "logical-replication-subscription-examples-deferred-slot",
+        "protocol-replication",
+        "logical-replication-failover",
+        "logicaldecoding-replication-slots-synchronization",
+        "logical-replication",
+        "functions-replication",
+        "logicaldecoding-explanation-log-dec"
+      ],
+      "HH07": [
+        "continuous-archiving",
+        "backup-archiving-wal",
+        "backup-timelines",
+        "wal-configuration",
+        "backup-pitr-recovery",
+        "wal-reliability",
+        "runtime-config-wal-settings",
+        "runtime-config-wal-archiving",
+        "functions-admin-backup",
+        "runtime-config-replication-standby"
+      ],
+      "HH08": [
+        "server-start",
+        "runtime-config-wal-archive-recovery",
+        "logfile-maintenance",
+        "runtime-config-error-handling",
+        "tutorial-createdb",
+        "hot-standby-admin",
+        "backup-pitr-recovery",
+        "bgworker",
+        "backup-lowlevel-base-backup",
+        "runtime-config-replication-standby"
+      ],
+      "HH09": [
+        "warm-standby",
+        "warm-standby-failover",
+        "hot-standby",
+        "hot-standby-admin",
+        "logicaldecoding-replication-slots",
+        "logicaldecoding-replication-slots-synchronization",
+        "hot-standby-caveats",
+        "streaming-replication",
+        "synchronous-replication",
+        "synchronous-replication-ha"
+      ],
+      "HH10": [
+        "functions-json",
+        "functions-sqljson-path",
+        "datatype-jsonpath",
+        "functions-sqljson-table",
+        "sqljson-query-functions",
+        "jsonpath-regular-expressions",
+        "datatype-json",
+        "auth-pg-hba-conf",
+        "functions-json-processing",
+        "functions-sqljson-check-expressions"
+      ],
+      "HC01": [
+        "rowtypes-usage",
+        "rowtypes-declaring",
+        "rowtypes-accessing",
+        "queries-table-aliases",
+        "queries-tablefunctions",
+        "infoschema-element-types",
+        "plpgsql-declaration-rowtypes",
+        "datatype-oid",
+        "xfunc-sql-composite-functions",
+        "pltcl-functions"
+      ],
+      "HC02": [
+        "tutorial-join",
+        "queries-from",
+        "queries-join",
+        "planner-optimizer-generating-possible-plans",
+        "explicit-joins",
+        "queries-with-cte-materialization",
+        "querytree",
+        "executor",
+        "queries-table-aliases",
+        "intagg-samples"
+      ],
+      "HC03": [
+        "streaming-replication",
+        "warm-standby",
+        "synchronous-replication",
+        "different-replication-solutions",
+        "logicaldecoding-replication-slots",
+        "protocol-replication",
+        "runtime-config-developer",
+        "logical-replication",
+        "cascading-replication",
+        "continuous-archiving-in-standby"
+      ],
+      "HC04": [
+        "runtime-config-query-enable",
+        "explicit-joins",
+        "runtime-config-query-constants",
+        "runtime-config-query-other",
+        "using-explain",
+        "using-explain-basics",
+        "indexes-bitmap-scans",
+        "pgplanadvice-how-it-works",
+        "fdw-planning",
+        "auto-explain-configuration-parameters"
+      ],
+      "HC05": [
+        "auth-ldap",
+        "oauth-validator-design-responsibilities",
+        "oauth-validator-design-guidelines",
+        "oauth-validator-design-usermap-delegation",
+        "auth-oauth",
+        "oauth-validator-callback-validate",
+        "isn-configuration-parameters",
+        "hot-standby-admin",
+        "auth-username-maps",
+        "oauth-validator-hba-example-usage"
+      ],
+      "HC06": [
+        "wal-async-commit",
+        "runtime-config-wal-settings",
+        "synchronous-replication",
+        "synchronous-replication-config",
+        "libpq-pipeline-errors",
+        "synchronous-replication-ha",
+        "transaction-iso",
+        "wal-configuration",
+        "xact-read-committed",
+        "protocol-flow-canceling-requests"
+      ],
+      "HC07": [
+        "synchronous-replication",
+        "different-replication-solutions",
+        "runtime-config-replication",
+        "runtime-config-replication-primary",
+        "high-availability",
+        "runtime-config-replication-standby",
+        "runtime-config-wal-settings",
+        "logical-replication",
+        "logicaldecoding-replication-slots-synchronization",
+        "wal-async-commit"
+      ],
+      "HC08": [
+        "ddl-rowsecurity",
+        "ddl-priv",
+        "rules-privileges",
+        "predefined-roles",
+        "role-membership",
+        "ddl-inherit",
+        "catalog-pg-policy",
+        "locking-rows",
+        "runtime-config-client-statement",
+        "trigger-definition"
+      ],
+      "HC09": [
+        "transaction-iso",
+        "xact-serializable",
+        "xact-repeatable-read",
+        "mvcc-intro",
+        "runtime-config-client-statement",
+        "mvcc-caveats",
+        "xact-read-committed",
+        "vacuum-for-wraparound",
+        "serializable-consistency",
+        "postgres-fdw-transaction-management"
+      ],
+      "HC10": [
+        "runtime-config-query-constants",
+        "using-explain",
+        "using-explain-analyze",
+        "using-explain-caveats",
+        "using-explain-basics",
+        "explicit-joins",
+        "row-estimation-examples",
+        "index-cost-estimation",
+        "seg-rationale",
+        "xoper-restrict"
+      ]
+    }
+  }
+}

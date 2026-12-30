@@ -1,0 +1,65 @@
+{
+  "model": "intfloat/multilingual-e5-small",
+  "metrics": {
+    "baseline": {
+      "overall": {
+        "n": 30,
+        "hit@5": 0.9333333333333333,
+        "mrr@10": 0.8297619047619047
+      },
+      "by_type": {
+        "cross-reference": {
+          "n": 10,
+          "hit@5": 1.0,
+          "mrr@10": 0.875
+        },
+        "hierarchical": {
+          "n": 10,
+          "hit@5": 0.9,
+          "mrr@10": 0.8
+        },
+        "local": {
+          "n": 10,
+          "hit@5": 0.9,
+          "mrr@10": 0.8142857142857143
+        }
+      }
+    },
+    "tree": {
+      "overall": {
+        "n": 30,
+        "hit@5": 0.9333333333333333,
+        "mrr@10": 0.8950396825396825
+      },
+      "by_type": {
+        "cross-reference": {
+          "n": 10,
+          "hit@5": 1.0,
+          "mrr@10": 1.0
+        },
+        "hierarchical": {
+          "n": 10,
+          "hit@5": 0.8,
+          "mrr@10": 0.8267857142857142
+        },
+        "local": {
+          "n": 10,
+          "hit@5": 1.0,
+          "mrr@10": 0.8583333333333332
+        }
+      }
+    }
+  },
+  "commit": "5c839a2a08b9b87a349be97371fac6c5a2873b10",
+  "questions_file": "data/questions.json",
+  "config": {
+    "norm": "z",
+    "promote": {
+      "require_own_chunks": false,
+      "min_own_words": 100,
+      "allow_root": false
+    },
+    "crossref_mode": "max",
+    "crossref_weight": 0.1
+  }
+}

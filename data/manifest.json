@@ -1,0 +1,1521 @@
+{
+  "source": "PostgreSQL 19.0 Documentation (DocBook SGML sources, tag REL_19_0)",
+  "repo": "https://github.com/postgres/postgres",
+  "docs_site": "https://www.postgresql.org/docs/19/",
+  "tag": "REL_19_0",
+  "commit": "5c839a2a08b9b87a349be97371fac6c5a2873b10",
+  "tarball": "https://codeload.github.com/postgres/postgres/tar.gz/refs/tags/REL_19_0",
+  "tarball_sha256": "cf1ad834ccc6cd51cc8463cc1b3bb459b437ec708c816e4ff4b3bbd1172d9650",
+  "parts": [
+    "Tutorial",
+    "The SQL Language",
+    "Server Administration",
+    "Client Interfaces",
+    "Server Programming",
+    "Internals",
+    "Appendixes"
+  ],
+  "excluded_parts": [
+    "Reference"
+  ],
+  "count": 84,
+  "chapters": [
+    {
+      "file": "start.sgml",
+      "page": "start",
+      "group": "Tutorial"
+    },
+    {
+      "file": "query.sgml",
+      "page": "query",
+      "group": "Tutorial"
+    },
+    {
+      "file": "advanced.sgml",
+      "page": "advanced",
+      "group": "Tutorial"
+    },
+    {
+      "file": "syntax.sgml",
+      "page": "syntax",
+      "group": "The SQL Language"
+    },
+    {
+      "file": "ddl.sgml",
+      "page": "ddl",
+      "group": "The SQL Language"
+    },
+    {
+      "file": "dml.sgml",
+      "page": "dml",
+      "group": "The SQL Language"
+    },
+    {
+      "file": "queries.sgml",
+      "page": "queries",
+      "group": "The SQL Language"
+    },
+    {
+      "file": "datatype.sgml",
+      "page": "datatype",
+      "group": "The SQL Language"
+    },
+    {
+      "file": "func/func.sgml",
+      "page": "func",
+      "group": "The SQL Language"
+    },
+    {
+      "file": "typeconv.sgml",
+      "page": "typeconv",
+      "group": "The SQL Language"
+    },
+    {
+      "file": "indices.sgml",
+      "page": "indices",
+      "group": "The SQL Language"
+    },
+    {
+      "file": "textsearch.sgml",
+      "page": "textsearch",
+      "group": "The SQL Language"
+    },
+    {
+      "file": "mvcc.sgml",
+      "page": "mvcc",
+      "group": "The SQL Language"
+    },
+    {
+      "file": "perform.sgml",
+      "page": "perform",
+      "group": "The SQL Language"
+    },
+    {
+      "file": "parallel.sgml",
+      "page": "parallel",
+      "group": "The SQL Language"
+    },
+    {
+      "file": "install-binaries.sgml",
+      "page": "install-binaries",
+      "group": "Server Administration"
+    },
+    {
+      "file": "installation.sgml",
+      "page": "installation",
+      "group": "Server Administration"
+    },
+    {
+      "file": "runtime.sgml",
+      "page": "runtime",
+      "group": "Server Administration"
+    },
+    {
+      "file": "config.sgml",
+      "page": "config",
+      "group": "Server Administration"
+    },
+    {
+      "file": "client-auth.sgml",
+      "page": "client-auth",
+      "group": "Server Administration"
+    },
+    {
+      "file": "user-manag.sgml",
+      "page": "user-manag",
+      "group": "Server Administration"
+    },
+    {
+      "file": "manage-ag.sgml",
+      "page": "manage-ag",
+      "group": "Server Administration"
+    },
+    {
+      "file": "charset.sgml",
+      "page": "charset",
+      "group": "Server Administration"
+    },
+    {
+      "file": "maintenance.sgml",
+      "page": "maintenance",
+      "group": "Server Administration"
+    },
+    {
+      "file": "backup.sgml",
+      "page": "backup",
+      "group": "Server Administration"
+    },
+    {
+      "file": "high-availability.sgml",
+      "page": "high-availability",
+      "group": "Server Administration"
+    },
+    {
+      "file": "monitoring.sgml",
+      "page": "monitoring",
+      "group": "Server Administration"
+    },
+    {
+      "file": "wal.sgml",
+      "page": "wal",
+      "group": "Server Administration"
+    },
+    {
+      "file": "logical-replication.sgml",
+      "page": "logical-replication",
+      "group": "Server Administration"
+    },
+    {
+      "file": "jit.sgml",
+      "page": "jit",
+      "group": "Server Administration"
+    },
+    {
+      "file": "regress.sgml",
+      "page": "regress",
+      "group": "Server Administration"
+    },
+    {
+      "file": "libpq.sgml",
+      "page": "libpq",
+      "group": "Client Interfaces"
+    },
+    {
+      "file": "lobj.sgml",
+      "page": "lobj",
+      "group": "Client Interfaces"
+    },
+    {
+      "file": "ecpg.sgml",
+      "page": "ecpg",
+      "group": "Client Interfaces"
+    },
+    {
+      "file": "information_schema.sgml",
+      "page": "information_schema",
+      "group": "Client Interfaces"
+    },
+    {
+      "file": "extend.sgml",
+      "page": "extend",
+      "group": "Server Programming"
+    },
+    {
+      "file": "trigger.sgml",
+      "page": "trigger",
+      "group": "Server Programming"
+    },
+    {
+      "file": "event-trigger.sgml",
+      "page": "event-trigger",
+      "group": "Server Programming"
+    },
+    {
+      "file": "rules.sgml",
+      "page": "rules",
+      "group": "Server Programming"
+    },
+    {
+      "file": "xplang.sgml",
+      "page": "xplang",
+      "group": "Server Programming"
+    },
+    {
+      "file": "plpgsql.sgml",
+      "page": "plpgsql",
+      "group": "Server Programming"
+    },
+    {
+      "file": "pltcl.sgml",
+      "page": "pltcl",
+      "group": "Server Programming"
+    },
+    {
+      "file": "plperl.sgml",
+      "page": "plperl",
+      "group": "Server Programming"
+    },
+    {
+      "file": "plpython.sgml",
+      "page": "plpython",
+      "group": "Server Programming"
+    },
+    {
+      "file": "spi.sgml",
+      "page": "spi",
+      "group": "Server Programming"
+    },
+    {
+      "file": "bgworker.sgml",
+      "page": "bgworker",
+      "group": "Server Programming"
+    },
+    {
+      "file": "logicaldecoding.sgml",
+      "page": "logicaldecoding",
+      "group": "Server Programming"
+    },
+    {
+      "file": "replication-origins.sgml",
+      "page": "replication-origins",
+      "group": "Server Programming"
+    },
+    {
+      "file": "archive-modules.sgml",
+      "page": "archive-modules",
+      "group": "Server Programming"
+    },
+    {
+      "file": "oauth-validators.sgml",
+      "page": "oauth-validators",
+      "group": "Server Programming"
+    },
+    {
+      "file": "arch-dev.sgml",
+      "page": "arch-dev",
+      "group": "Internals"
+    },
+    {
+      "file": "catalogs.sgml",
+      "page": "catalogs",
+      "group": "Internals"
+    },
+    {
+      "file": "system-views.sgml",
+      "page": "system-views",
+      "group": "Internals"
+    },
+    {
+      "file": "protocol.sgml",
+      "page": "protocol",
+      "group": "Internals"
+    },
+    {
+      "file": "sources.sgml",
+      "page": "sources",
+      "group": "Internals"
+    },
+    {
+      "file": "nls.sgml",
+      "page": "nls",
+      "group": "Internals"
+    },
+    {
+      "file": "plhandler.sgml",
+      "page": "plhandler",
+      "group": "Internals"
+    },
+    {
+      "file": "fdwhandler.sgml",
+      "page": "fdwhandler",
+      "group": "Internals"
+    },
+    {
+      "file": "tablesample-method.sgml",
+      "page": "tablesample-method",
+      "group": "Internals"
+    },
+    {
+      "file": "custom-scan.sgml",
+      "page": "custom-scan",
+      "group": "Internals"
+    },
+    {
+      "file": "geqo.sgml",
+      "page": "geqo",
+      "group": "Internals"
+    },
+    {
+      "file": "tableam.sgml",
+      "page": "tableam",
+      "group": "Internals"
+    },
+    {
+      "file": "indexam.sgml",
+      "page": "indexam",
+      "group": "Internals"
+    },
+    {
+      "file": "wal-for-extensions.sgml",
+      "page": "wal-for-extensions",
+      "group": "Internals"
+    },
+    {
+      "file": "indextypes.sgml",
+      "page": "indextypes",
+      "group": "Internals"
+    },
+    {
+      "file": "storage.sgml",
+      "page": "storage",
+      "group": "Internals"
+    },
+    {
+      "file": "xact.sgml",
+      "page": "xact",
+      "group": "Internals"
+    },
+    {
+      "file": "bki.sgml",
+      "page": "bki",
+      "group": "Internals"
+    },
+    {
+      "file": "planstats.sgml",
+      "page": "planstats",
+      "group": "Internals"
+    },
+    {
+      "file": "backup-manifest.sgml",
+      "page": "backup-manifest",
+      "group": "Internals"
+    },
+    {
+      "file": "errcodes.sgml",
+      "page": "errcodes",
+      "group": "Appendixes"
+    },
+    {
+      "file": "datetime.sgml",
+      "page": "datetime",
+      "group": "Appendixes"
+    },
+    {
+      "file": "keywords.sgml",
+      "page": "keywords",
+      "group": "Appendixes"
+    },
+    {
+      "file": "features.sgml",
+      "page": "features",
+      "group": "Appendixes"
+    },
+    {
+      "file": "release.sgml",
+      "page": "release",
+      "group": "Appendixes"
+    },
+    {
+      "file": "contrib.sgml",
+      "page": "contrib",
+      "group": "Appendixes"
+    },
+    {
+      "file": "external-projects.sgml",
+      "page": "external-projects",
+      "group": "Appendixes"
+    },
+    {
+      "file": "sourcerepo.sgml",
+      "page": "sourcerepo",
+      "group": "Appendixes"
+    },
+    {
+      "file": "docguide.sgml",
+      "page": "docguide",
+      "group": "Appendixes"
+    },
+    {
+      "file": "limits.sgml",
+      "page": "limits",
+      "group": "Appendixes"
+    },
+    {
+      "file": "acronyms.sgml",
+      "page": "acronyms",
+      "group": "Appendixes"
+    },
+    {
+      "file": "glossary.sgml",
+      "page": "glossary",
+      "group": "Appendixes"
+    },
+    {
+      "file": "color.sgml",
+      "page": "color",
+      "group": "Appendixes"
+    },
+    {
+      "file": "appendix-obsolete.sgml",
+      "page": "appendix-obsolete",
+      "group": "Appendixes"
+    }
+  ],
+  "files": [
+    {
+      "path": "COPYRIGHT",
+      "bytes": 1198,
+      "sha256": "3d6af92ff8a4c2cdf69afb1cf44edea727922f5cd0cf8b5f72b11cdecac8fdfd"
+    },
+    {
+      "path": "acronyms.sgml",
+      "bytes": 21022,
+      "sha256": "89ca04b913177af858b5ceacc6f859aa7a8728667b4a71d56640dfb8529be438"
+    },
+    {
+      "path": "advanced.sgml",
+      "bytes": 26749,
+      "sha256": "d36338e5d4c03d71286e1391c8d9f10706bdf1d159ee30ebcbd0f23ff47c1036"
+    },
+    {
+      "path": "amcheck.sgml",
+      "bytes": 24698,
+      "sha256": "a39d997ca0361e2d04f4dea66ff9ea1cffa296a66e96b00b75a4577506659f03"
+    },
+    {
+      "path": "appendix-obsolete-auth-radius.sgml",
+      "bytes": 601,
+      "sha256": "6339009c51804f0fd37a0b504e32a37fb7496abbbb3594cf356a32e5d863538d"
+    },
+    {
+      "path": "appendix-obsolete-default-roles.sgml",
+      "bytes": 867,
+      "sha256": "08bc605840742e781d4df8ca962ec1d8a9b6fb412764019aa48711e8a749a452"
+    },
+    {
+      "path": "appendix-obsolete-pgreceivexlog.sgml",
+      "bytes": 927,
+      "sha256": "7e744ed5d525809156d7feea2ad2f46bba207363be841dcbde76d253dd1b3297"
+    },
+    {
+      "path": "appendix-obsolete-pgresetxlog.sgml",
+      "bytes": 907,
+      "sha256": "addeb18efe79e717c5ec617a201f6defef3cd3bd7f3d86c5ed69426a40ef4bcb"
+    },
+    {
+      "path": "appendix-obsolete-pgxlogdump.sgml",
+      "bytes": 882,
+      "sha256": "c1872ef206d942c2fbf6c28ae2854f1c9196e2d31bd3fd11df9d9225a357a0ff"
+    },
+    {
+      "path": "appendix-obsolete-recovery-config.sgml",
+      "bytes": 1966,
+      "sha256": "b9de71c6cad54ec047fa9c6300ac709e79324060a1cc4f417854f115cbed3450"
+    },
+    {
+      "path": "appendix-obsolete.sgml",
+      "bytes": 1680,
+      "sha256": "ba138951c037a913fc0ae82bc8b08b11f9942dc9fd94334e10393c935e4ec397"
+    },
+    {
+      "path": "arch-dev.sgml",
+      "bytes": 25126,
+      "sha256": "decb09800df4db86724a40f1d153574b35260eb05b0eea649a5adf18be60b9c9"
+    },
+    {
+      "path": "archive-modules.sgml",
+      "bytes": 7079,
+      "sha256": "1aa5b55838ff64a0fcb8697854cf454fdcc3cca6d1fd68e103ca250f38030c39"
+    },
+    {
+      "path": "array.sgml",
+      "bytes": 26205,
+      "sha256": "a432afb453ba3e4fc99b3b8055794fbd1f1d2980a85b14933ea8bae285dc6ab4"
+    },
+    {
+      "path": "auth-delay.sgml",
+      "bytes": 1762,
+      "sha256": "d15bc1604b995d5b16e9907634b6c8a5d8b378bfa5f5b61716ca40c1a9d48f3b"
+    },
+    {
+      "path": "auto-explain.sgml",
+      "bytes": 15725,
+      "sha256": "24c66cf2ce34da2fb38163655691b81948625a577b86466aedb2bba904407b87"
+    },
+    {
+      "path": "backup-manifest.sgml",
+      "bytes": 7858,
+      "sha256": "6fc86081136a6582ce9eb1fbd3ab3cf3cefbcb686cd829713ba208401f20ec64"
+    },
+    {
+      "path": "backup.sgml",
+      "bytes": 77174,
+      "sha256": "c1e5ae4c074de78b1eec236c92ba3d02bf0293fb1c79c59d295dc2d677eba3dc"
+    },
+    {
+      "path": "basebackup-to-shell.sgml",
+      "bytes": 3202,
+      "sha256": "0c07e8768b71a8d0f1d439be007dec2297f4225f9e41459f63b84cbb61b186ba"
+    },
+    {
+      "path": "basic-archive.sgml",
+      "bytes": 2505,
+      "sha256": "5ff1b0ece9cad3d7213ac040513cc20cf969868c8b9d1378b601e5a76a9aa83d"
+    },
+    {
+      "path": "bgworker.sgml",
+      "bytes": 16813,
+      "sha256": "19b51001aa14d652e9731d7f0c669129e61a1b7ec254541451bfb3d01bbf410f"
+    },
+    {
+      "path": "biblio.sgml",
+      "bytes": 16893,
+      "sha256": "c7034bb9981c811ecdaa6adf168b93888de353e90ffedac0055170c59823a56e"
+    },
+    {
+      "path": "bki.sgml",
+      "bytes": 44224,
+      "sha256": "85ca864a3e120e90f8fc117d402cabc0b05367e13eda9ce2a75e2dd5e7c7dfe6"
+    },
+    {
+      "path": "bloom.sgml",
+      "bytes": 10425,
+      "sha256": "d31d1404d80b06bdbed4bb3936da03ef1b7869d49976dd0c06c0c1b72d404b22"
+    },
+    {
+      "path": "brin.sgml",
+      "bytes": 54178,
+      "sha256": "c727ddf2fddfdea49095e14a1eb15bffebb41efee635b70212aa2b8007bb7c8e"
+    },
+    {
+      "path": "btree-gin.sgml",
+      "bytes": 2407,
+      "sha256": "33d3a8aac55673a9db2071b9d53ddbba437783a08050b078c20a37c32eef1d41"
+    },
+    {
+      "path": "btree-gist.sgml",
+      "bytes": 6866,
+      "sha256": "1db636a0292e37ab56b8d5dc768cb79e2d64dedde74c40294e62b2ab0d7583c0"
+    },
+    {
+      "path": "btree.sgml",
+      "bytes": 41478,
+      "sha256": "10c23e85d146d6c249cca7d4f9c87415517db6651ed90a59376f69232ec36eb6"
+    },
+    {
+      "path": "catalogs.sgml",
+      "bytes": 345134,
+      "sha256": "5a9fe774bfa52f3d078c649fce89078790fe7ed4ca086cc0a635c64c832a016c"
+    },
+    {
+      "path": "charset.sgml",
+      "bytes": 122004,
+      "sha256": "77fe51b198ca11a158e533a99b8ada77a061b4e49240cc2847cfc6e8b8532ae1"
+    },
+    {
+      "path": "citext.sgml",
+      "bytes": 10162,
+      "sha256": "ec7cfa6920ce255d14670eea77ffc687e5df739c506406231260b6708b066bb5"
+    },
+    {
+      "path": "client-auth.sgml",
+      "bytes": 108243,
+      "sha256": "ee703734bc6f9eeb0788ec2ba1f68f62d77db823f860f115c30f4fad6156e3a0"
+    },
+    {
+      "path": "color.sgml",
+      "bytes": 3075,
+      "sha256": "1c482e411cb16d9b026a5afd15a23a5b7eb815f6aee6348ccec61a80635d4d3f"
+    },
+    {
+      "path": "config.sgml",
+      "bytes": 609473,
+      "sha256": "28151e2b9bec7b62d187fa437052729e0e354e7ad382db26cbb37a6c43db8d1a"
+    },
+    {
+      "path": "contrib-spi.sgml",
+      "bytes": 8314,
+      "sha256": "4f18301af2d56b086d52ff3e596b9483da01ddcd533b0b6e9528c189ea672934"
+    },
+    {
+      "path": "contrib.sgml",
+      "bytes": 7686,
+      "sha256": "3a6da05cd7ebf78e61e7db95b9e3606477d47637139642547566012fed86257e"
+    },
+    {
+      "path": "cube.sgml",
+      "bytes": 21720,
+      "sha256": "d5b216a658e61a22881e729ec42f1a26bffb7f90a5f803315161f0bafc9b5315"
+    },
+    {
+      "path": "custom-rmgr.sgml",
+      "bytes": 4021,
+      "sha256": "356b723d218b0fe2ca1dcd245c07b517c97561e448279aaacf7d73af1487f7b7"
+    },
+    {
+      "path": "custom-scan.sgml",
+      "bytes": 18792,
+      "sha256": "fc4d4876b2ecb424a94abad8716ab09fc52f856672d8cef1cf6c36d10945c129"
+    },
+    {
+      "path": "datatype.sgml",
+      "bytes": 198055,
+      "sha256": "ef717a4e03d52358eb64bf43b2ba61762e2784458574cad5f314e600a3abe60d"
+    },
+    {
+      "path": "datetime.sgml",
+      "bytes": 34530,
+      "sha256": "b6b30f127bf30d0d20065a1422c57870f2cf2e6472c2fa3e9f43e5d8bb19c4a7"
+    },
+    {
+      "path": "dblink.sgml",
+      "bytes": 60292,
+      "sha256": "448bceaecec72980a1f03a765f09366e0a380e47a0294109723a710b48e20f12"
+    },
+    {
+      "path": "ddl.sgml",
+      "bytes": 225027,
+      "sha256": "dbf9089abaa59333b9ca15c32b2ae5d0ccc700c0872673cf5ee18b721895ee1a"
+    },
+    {
+      "path": "dfunc.sgml",
+      "bytes": 6800,
+      "sha256": "d90ed1517c2ff017fa79070167fa92f5df7483fffbca1baed70e840523148acf"
+    },
+    {
+      "path": "dict-int.sgml",
+      "bytes": 3174,
+      "sha256": "d383b7ae7c6da1c822cccddcea877f2661cdd4447575c929e568d72016ca45dd"
+    },
+    {
+      "path": "dict-xsyn.sgml",
+      "bytes": 4428,
+      "sha256": "c0c80f643a334af19e8e1046c2f59927bc9941158bb846923b088276a5612b7c"
+    },
+    {
+      "path": "dml.sgml",
+      "bytes": 14502,
+      "sha256": "a94031bb345ccf10d1fb4d449af3af4d4afcf0ded2c2727d017757e77677aeea"
+    },
+    {
+      "path": "docguide.sgml",
+      "bytes": 22110,
+      "sha256": "8e0ffc315b3f70d388db4e05abf46f5ab1a67b849f9a0a9e3083f4eb667a3b7d"
+    },
+    {
+      "path": "earthdistance.sgml",
+      "bytes": 9220,
+      "sha256": "d3a7bb1732eca98d2b5d606f77fe09606a42565d16e329f386a62360e613f4fe"
+    },
+    {
+      "path": "ecpg.sgml",
+      "bytes": 332952,
+      "sha256": "8b9e9c06182f831aa27f723f899b78efc2a11eb820ff51b762b6f17affa55ab6"
+    },
+    {
+      "path": "errcodes-table.sgml",
+      "bytes": 34646,
+      "sha256": "fd33afb11fbed213c22ebc89ef849de4e4721acaa57c75d3882b5ca70e7da10b"
+    },
+    {
+      "path": "errcodes.sgml",
+      "bytes": 3453,
+      "sha256": "8861a17f7b64b0d08518ddfbea832851f75372953c7a267514c3e864b97b6a3a"
+    },
+    {
+      "path": "event-trigger.sgml",
+      "bytes": 19145,
+      "sha256": "922be9ebebd263b5602e0787722c17e893d5fc37e2004d7be5e00ef1512babff"
+    },
+    {
+      "path": "extend.sgml",
+      "bytes": 83882,
+      "sha256": "6a183296b548ab2a0592dd033535728d6de6e144874fbcf719ed2c831e735f9a"
+    },
+    {
+      "path": "external-projects.sgml",
+      "bytes": 4487,
+      "sha256": "de410783ff0174bf8d44dc3f314ae5d6a60e12f74504a8b132030ed2f1313e53"
+    },
+    {
+      "path": "fdwhandler.sgml",
+      "bytes": 101080,
+      "sha256": "8ddd155390e1e23197f870925387c08043dede54ea793343e848f7b728499376"
+    },
+    {
+      "path": "features-supported.sgml",
+      "bytes": 56291,
+      "sha256": "d51ff0f31cf74e6686d6a083806c2cee90aad917d75b16088b27d2a49de13a5e"
+    },
+    {
+      "path": "features-unsupported.sgml",
+      "bytes": 36367,
+      "sha256": "0be0c49ee28477dff7f35cb46b89a42d7bc576c45cc519a6175b04a0587c793f"
+    },
+    {
+      "path": "features.sgml",
+      "bytes": 20914,
+      "sha256": "bc0e63730a59dca197de396616a36138f5756e9ed3c24cb2f10391137e36c9a1"
+    },
+    {
+      "path": "file-fdw.sgml",
+      "bytes": 10123,
+      "sha256": "60681e936322085602445da8a2dd5cd6c34bfa353a42523abcbfc639b7b84046"
+    },
+    {
+      "path": "filelist.sgml",
+      "bytes": 9148,
+      "sha256": "7a50c9b46bdcd0d29b265b0e82b4e30c97f6992269e43ebff40c90a74a7f6e47"
+    },
+    {
+      "path": "func/allfiles.sgml",
+      "bytes": 2270,
+      "sha256": "fdcc1e43b3c3a1f21520e4dedebb686c4a5f13f55e494d3d5538aa15a5ce7e83"
+    },
+    {
+      "path": "func/func-admin.sgml",
+      "bytes": 134278,
+      "sha256": "30221ee4645eaa48f23948cb463dc8f36069d7594720698b3d5491c72d0ad938"
+    },
+    {
+      "path": "func/func-aggregate.sgml",
+      "bytes": 54852,
+      "sha256": "6105b09b5760a8fb3d19f07f968b21bbb32c55a2c2b79fb3f28f152d27f772ae"
+    },
+    {
+      "path": "func/func-array.sgml",
+      "bytes": 23259,
+      "sha256": "883783d5a84d8c760d36b39c307b94f5f54fc8ec1029ee5ec926927f746ac941"
+    },
+    {
+      "path": "func/func-binarystring.sgml",
+      "bytes": 33746,
+      "sha256": "6c19e6d59f18bb179add17400f64298d612a5f4642fc4905c7e038adc2dceada"
+    },
+    {
+      "path": "func/func-bitstring.sgml",
+      "bytes": 11900,
+      "sha256": "6b9d94dda53d3dd0c30e952285d2660ffc0c56f7566c8629cc85daec7b0faed6"
+    },
+    {
+      "path": "func/func-comparison.sgml",
+      "bytes": 22567,
+      "sha256": "79ae933c796becee07d670b694533e0ecacd1360ab6e9982d549a7988cc02ccc"
+    },
+    {
+      "path": "func/func-comparisons.sgml",
+      "bytes": 12504,
+      "sha256": "a1ea4ec997f818cd244c5d95d0fb7a74c0f498b22d48a1bcccd35f2f337da43f"
+    },
+    {
+      "path": "func/func-conditional.sgml",
+      "bytes": 9168,
+      "sha256": "b4e4fd6f0b2c5a6337b8bdf801cd8a1e3ad56adb4e8f1edec08134916869851c"
+    },
+    {
+      "path": "func/func-datetime.sgml",
+      "bytes": 84757,
+      "sha256": "f49929857b53e7335bda07aa41af97c2a1ea481c0be58b5a2038ac5075e875a3"
+    },
+    {
+      "path": "func/func-enum.sgml",
+      "bytes": 4074,
+      "sha256": "3d126a3ec955fda38e5847ea181f5e56802c840e94c9aa39c5c83e37a63ad312"
+    },
+    {
+      "path": "func/func-event-triggers.sgml",
+      "bytes": 10713,
+      "sha256": "4e5a95803ce7903562d58e95e1de9824fe36d8ce0a27c3b68680865583f21b54"
+    },
+    {
+      "path": "func/func-formatting.sgml",
+      "bytes": 45664,
+      "sha256": "814f2f01a51f6ea9cd0c48186e867c196e487d1474ae3d91b4d4d730d162f835"
+    },
+    {
+      "path": "func/func-geometry.sgml",
+      "bytes": 43909,
+      "sha256": "34fae44cf646004101d07c5e1012aab79dbe935dc1e7cbffb0151b6c18312018"
+    },
+    {
+      "path": "func/func-info.sgml",
+      "bytes": 144849,
+      "sha256": "61c30651fc6755ca9e5498b9ed2afb6bff613681aee303b51f4ffd1e2580d0d7"
+    },
+    {
+      "path": "func/func-json.sgml",
+      "bytes": 164380,
+      "sha256": "7b06eed67ca99dfafbc2eafb6d66e4a7edcef97b6542660534413355130475c0"
+    },
+    {
+      "path": "func/func-logical.sgml",
+      "bytes": 3555,
+      "sha256": "92e2e23044e46085bc4dd8f697a4dfa8d6a6b7cb25293d844780c91dd2c80bdc"
+    },
+    {
+      "path": "func/func-matching.sgml",
+      "bytes": 102227,
+      "sha256": "1664ac406db571d091ef46795502cc1f9f0fe663f2c7bb765f54c5786682bb34"
+    },
+    {
+      "path": "func/func-math.sgml",
+      "bytes": 51751,
+      "sha256": "e3486c8b40ff558f160f43643b62aa2813400e9557f0c6a26eef019809bb5a40"
+    },
+    {
+      "path": "func/func-merge-support.sgml",
+      "bytes": 2241,
+      "sha256": "c8941dafbc1a5a347aefbabfb974c6644e5d6d48c5f36c030c3e09cd4721b63a"
+    },
+    {
+      "path": "func/func-net.sgml",
+      "bytes": 19014,
+      "sha256": "c4b8f5d814cf114145bef21c2133bcebd69298a1ff274098b01c31e3df6b1bf2"
+    },
+    {
+      "path": "func/func-range.sgml",
+      "bytes": 35999,
+      "sha256": "2725967e05b5ddad76c625f54213f61512788129576b12f68ec17c6ae92902c3"
+    },
+    {
+      "path": "func/func-sequence.sgml",
+      "bytes": 10027,
+      "sha256": "123c0183094cb8951be02ede0ad806778607474c150e83c06ec61cd790dcd449"
+    },
+    {
+      "path": "func/func-srf.sgml",
+      "bytes": 9888,
+      "sha256": "b090d480531b27db4ff9294b3c885ce1b04135851b3eaea6f7261cca2654eb16"
+    },
+    {
+      "path": "func/func-statistics.sgml",
+      "bytes": 2606,
+      "sha256": "c96e04fb3ee884bab2b75531d0927d656ae94cfaa2ad79c4cab624bb62c77812"
+    },
+    {
+      "path": "func/func-string.sgml",
+      "bytes": 72107,
+      "sha256": "fced29922b0bdeeb7bec7098c0b14f03d66d71cd1510a00fc6f044d8bfdef1f5"
+    },
+    {
+      "path": "func/func-subquery.sgml",
+      "bytes": 13574,
+      "sha256": "e2461a30837cf5df757b71625b4b25f8de98fddc31461f96ededce990e5f4bd9"
+    },
+    {
+      "path": "func/func-textsearch.sgml",
+      "bytes": 40812,
+      "sha256": "3720bd5204364b70707e530a4655215a7e83946fafc1474b81e1d3de89bfe580"
+    },
+    {
+      "path": "func/func-tid.sgml",
+      "bytes": 1685,
+      "sha256": "d7112cc55fe787fa1fe572cb51f6a0a105cf76da8cca31e102b9c1d05ee5c3aa"
+    },
+    {
+      "path": "func/func-trigger.sgml",
+      "bytes": 5322,
+      "sha256": "5e6b5aae7b88d429c36808f45f28342f68cfb950e4370b8f99f2ced582bf34a5"
+    },
+    {
+      "path": "func/func-uuid.sgml",
+      "bytes": 5736,
+      "sha256": "fa264ef9179f93c0872d34181415210bc0e1bcd92c4ac094118cfc03a695f823"
+    },
+    {
+      "path": "func/func-window.sgml",
+      "bytes": 11492,
+      "sha256": "846b307a3e705f3643e80eadf1ec37aa88ae230b93c01eef289b6a62e663201b"
+    },
+    {
+      "path": "func/func-xml.sgml",
+      "bytes": 47364,
+      "sha256": "8e695a8fdfdaaefe50ec7c840e1728cc4e20fa2963bfa90cc99769e6c7a81464"
+    },
+    {
+      "path": "func/func.sgml",
+      "bytes": 2458,
+      "sha256": "2ad5dfdc1acf298a76206f9d90e1d55f61b5cb817badb6f1befbb5e1168c8eaa"
+    },
+    {
+      "path": "fuzzystrmatch.sgml",
+      "bytes": 11291,
+      "sha256": "399ae8208c100cfd6d64b23730d5b05d18bfade95d6a3bc626ca9677cdc9c9b7"
+    },
+    {
+      "path": "generic-wal.sgml",
+      "bytes": 5954,
+      "sha256": "286c5f59c255c6e30b43c6cc63925eadbff18529dd57b51b5bee9ee93a948532"
+    },
+    {
+      "path": "geqo.sgml",
+      "bytes": 11525,
+      "sha256": "a6571479b95888ebd5e18432035ebf5563e0b6e7469fe101b0e11dc28c645ef5"
+    },
+    {
+      "path": "gin.sgml",
+      "bytes": 31299,
+      "sha256": "c661ad8dd9891c6c704e452dc5d27cddd06cc6f9062ce83ddde3f6db0473300d"
+    },
+    {
+      "path": "gist.sgml",
+      "bytes": 54262,
+      "sha256": "aec0ccb73b59e51f8f9c746f51758d3fee5b402300ebc4fec4c04343cccda581"
+    },
+    {
+      "path": "glossary.sgml",
+      "bytes": 85310,
+      "sha256": "60e5bbc60f3e3c89ca1c1a9e1737b21cfabb58083e753a126b8cb051e5faef0f"
+    },
+    {
+      "path": "hash.sgml",
+      "bytes": 6759,
+      "sha256": "f4f181c353468a46e83ef3b12c1051dded59200d81c39697c9496f583ac0cd96"
+    },
+    {
+      "path": "high-availability.sgml",
+      "bytes": 107016,
+      "sha256": "9bb07d68ac18ccee973967cae9c9fde89daaa9eef662480a4479c90d4a86463a"
+    },
+    {
+      "path": "history.sgml",
+      "bytes": 8817,
+      "sha256": "a9f475e6dd0cf45dae89aacab6b72158152684d6f1760b17f178a40ffa9d5878"
+    },
+    {
+      "path": "hstore.sgml",
+      "bytes": 31622,
+      "sha256": "aad72e81b010fe8cea4d411ae1a9c4b7578b005ca8282afac66a1c08db19dca8"
+    },
+    {
+      "path": "indexam.sgml",
+      "bytes": 72798,
+      "sha256": "61ba495a71b0a287eafe0566a9df87450a89b8ba0e09a8430ef3243d1e1adcf3"
+    },
+    {
+      "path": "indextypes.sgml",
+      "bytes": 168,
+      "sha256": "2059ff25494d4e073695a8f0a68a0c3d48369ba598814c7354139c7b8ef91f26"
+    },
+    {
+      "path": "indices.sgml",
+      "bytes": 71070,
+      "sha256": "2c132e861c91293f28377d4709d80d94dba16462fb96b280a74fa9a529d1ad26"
+    },
+    {
+      "path": "info.sgml",
+      "bytes": 2231,
+      "sha256": "fbb94281f0669a540f4d31e22c647a79972245240a24494ab152ec72d1f42935"
+    },
+    {
+      "path": "information_schema.sgml",
+      "bytes": 284053,
+      "sha256": "8ede1c4e3f15e436b45e27bd9f4000ed98e797aeaf7aa185f87622a9342df963"
+    },
+    {
+      "path": "install-binaries.sgml",
+      "bytes": 912,
+      "sha256": "cd2d4e0bf9375179aa5ccae11093817c58adb30e23c621970f756e5c4d89b6ec"
+    },
+    {
+      "path": "installation.sgml",
+      "bytes": 156520,
+      "sha256": "574d0a99732c43713b94ebe880d7d78d9ef393272ee78bc7502d6550d88c5dcc"
+    },
+    {
+      "path": "intagg.sgml",
+      "bytes": 4347,
+      "sha256": "eddf806b8b1ca333578cb05b08cadea346fbc00156e4e31324b922e86b07843a"
+    },
+    {
+      "path": "intarray.sgml",
+      "bytes": 16879,
+      "sha256": "d785b16303350b11817a1d0f6a21951bc5e9d9104291bb1ea1aea0314588c6ee"
+    },
+    {
+      "path": "intro.sgml",
+      "bytes": 5086,
+      "sha256": "0be3bbb28d71b24f53a4996fd5e0effb37ce0a84c35a1c05081c65cec91428b7"
+    },
+    {
+      "path": "isn.sgml",
+      "bytes": 13773,
+      "sha256": "1337a72f645b20d6fa8389641b0e8d281deec35e054dfaa22640df338fa867d1"
+    },
+    {
+      "path": "jit.sgml",
+      "bytes": 11793,
+      "sha256": "76ec2901d71b76fa2b62c271b3863aa82ec8cc3713d3a18a506849963e96eef7"
+    },
+    {
+      "path": "json.sgml",
+      "bytes": 41974,
+      "sha256": "b263267a8f6416a52c2b8f837e368634fe7bf2d10a85726ad03b054b6615a8d6"
+    },
+    {
+      "path": "keywords-table.sgml",
+      "bytes": 146212,
+      "sha256": "3654e840020d3910407897de5f062a3818bed4be2ef5d21574ba8d58dc786945"
+    },
+    {
+      "path": "keywords.sgml",
+      "bytes": 3944,
+      "sha256": "6b5ab0ba748b326148c02963b2bd15ac96054e08141cc0107c0b107e117ccdd3"
+    },
+    {
+      "path": "legal.sgml",
+      "bytes": 1629,
+      "sha256": "75e566020e07cd7652a16ca7965234c3614fb9b023ff2d94f20f40a719f27cdb"
+    },
+    {
+      "path": "libpq.sgml",
+      "bytes": 454560,
+      "sha256": "7db205110b43335b2d5a721cbaca9c1b9c9ee6d8fd2938560b0f56af542b8bc7"
+    },
+    {
+      "path": "limits.sgml",
+      "bytes": 4850,
+      "sha256": "1fc3b2c5d7dfc1a40d97c1c20a46ce9a79aa7c97eae776900f7614af80cc99fc"
+    },
+    {
+      "path": "lo.sgml",
+      "bytes": 4799,
+      "sha256": "7d608985dd55b0ed58bdddaf5379a0bf18b72120fa926e3d84ac6a58900447a8"
+    },
+    {
+      "path": "lobj.sgml",
+      "bytes": 34744,
+      "sha256": "ada149229953c3e5df6b91f3417605a4e12096a29fd3bb75e5a087ba3257a67e"
+    },
+    {
+      "path": "logical-replication.sgml",
+      "bytes": 136204,
+      "sha256": "dfb38645520a3fc1a813e4870febb844378e19cba587ba8509ef9eb4ae12500d"
+    },
+    {
+      "path": "logicaldecoding.sgml",
+      "bytes": 76791,
+      "sha256": "897d2c017dd07edea709b875745b48c5b557efaffceae106d9bf2f15f5deaa5a"
+    },
+    {
+      "path": "ltree.sgml",
+      "bytes": 30696,
+      "sha256": "ea62c4977ca842f438a10a68e0b05f669a16aea7b69e707692fbaeb61ee3d96f"
+    },
+    {
+      "path": "maintenance.sgml",
+      "bytes": 69798,
+      "sha256": "cc0f8e483b5a8892a91f037e3fb8024dc17f65ef3182576a99f4880fffa7054b"
+    },
+    {
+      "path": "manage-ag.sgml",
+      "bytes": 23841,
+      "sha256": "816c4bb691531f8bb5a02edd5de0184a53fca4de6ac1fed5422679d2c3f170ef"
+    },
+    {
+      "path": "monitoring.sgml",
+      "bytes": 304845,
+      "sha256": "df50452f8aab8fece06369222b02d4c79ef1679ff2b1158b53c57a99627be8e9"
+    },
+    {
+      "path": "mvcc.sgml",
+      "bytes": 83076,
+      "sha256": "9622d348eaf25a4efe5d0a27b6efb4e2ba7a41814cbdd370fe07483408576343"
+    },
+    {
+      "path": "nls.sgml",
+      "bytes": 20010,
+      "sha256": "cf6bcc188f36e732bf760c650c5d51e697a38cec8c5b77252693974da15e7a8c"
+    },
+    {
+      "path": "notation.sgml",
+      "bytes": 1226,
+      "sha256": "e1903ee13675a24404300c7b0fe8a82ad4ef55f65c3d8346cc9995afd7b23c14"
+    },
+    {
+      "path": "oauth-validators.sgml",
+      "bytes": 28795,
+      "sha256": "b1af4013840e4e9ccb9cfd234e27cbfd0365bf19e6564b0a606b5cab0f33cd39"
+    },
+    {
+      "path": "oid2name.sgml",
+      "bytes": 12177,
+      "sha256": "7b51651e014de2c3df0c547ca5794193b8cea19601f8eb44fb9ff074253746b1"
+    },
+    {
+      "path": "pageinspect.sgml",
+      "bytes": 34115,
+      "sha256": "76bb51da57c087097f6dd383734e6a6c9f46d27963a5b96621b592f7abf195a9"
+    },
+    {
+      "path": "parallel.sgml",
+      "bytes": 27446,
+      "sha256": "17933688a1a920fd11768d2171c4b2a6144c0b0aad94f75fb16b1f95cce90774"
+    },
+    {
+      "path": "passwordcheck.sgml",
+      "bytes": 3442,
+      "sha256": "ee539c698a2b5a67f92bb6c5535f24f232dbbb8ab910c84b56205067e279b3af"
+    },
+    {
+      "path": "perform.sgml",
+      "bytes": 104608,
+      "sha256": "777511d50b74885adfcb395df2dde85ccf6b856bbc4945b8e04774f7820de80b"
+    },
+    {
+      "path": "pgbuffercache.sgml",
+      "bytes": 27541,
+      "sha256": "5f05578833db714efd45344aa20b0ab787d48f2f219ae07f8558a3060936accc"
+    },
+    {
+      "path": "pgcrypto.sgml",
+      "bytes": 41988,
+      "sha256": "669cac79b1255360fbcede9fefb869e82975c75898503a9e4ce4df453c4b0ed4"
+    },
+    {
+      "path": "pgfreespacemap.sgml",
+      "bytes": 3253,
+      "sha256": "4316b66dc538e6b5a4a6bc0ded8d9bf847b7e7bc93633b53e41e91e63a15207c"
+    },
+    {
+      "path": "pglogicalinspect.sgml",
+      "bytes": 4457,
+      "sha256": "b73a5a0185738f5d849020c87756b52e9e8a23b67e09314502ac327fdd9b254a"
+    },
+    {
+      "path": "pgoverexplain.sgml",
+      "bytes": 7378,
+      "sha256": "f3951ec0ee4603f6948bb0b1fe64c30c568d7eefed49f021c8fda7c5f9949765"
+    },
+    {
+      "path": "pgplanadvice.sgml",
+      "bytes": 36865,
+      "sha256": "f81d545302e385b8d8cfcdfa2cd6d2446d15f675f843db40c023d2a8235b92b6"
+    },
+    {
+      "path": "pgprewarm.sgml",
+      "bytes": 5305,
+      "sha256": "5399c7d05c7c9723c5962dd8817a3628305b8a83d74f0ad4eaf2da863b988c67"
+    },
+    {
+      "path": "pgrowlocks.sgml",
+      "bytes": 4480,
+      "sha256": "6c4d22f35bd741a7fc8f00ec0f0f17de1568f8e5552bda39cb646b8ee9000407"
+    },
+    {
+      "path": "pgstashadvice.sgml",
+      "bytes": 10313,
+      "sha256": "d416ca8e41b45fa2b0a255ebd6002e5bc268f8b4e14539e56903b70f8b50bc55"
+    },
+    {
+      "path": "pgstatstatements.sgml",
+      "bytes": 43984,
+      "sha256": "43d4cfca51fd9dd8453bdadd436c099eb85ed0b1916d17b8caa3364a792a3198"
+    },
+    {
+      "path": "pgstattuple.sgml",
+      "bytes": 19276,
+      "sha256": "e5d8260e0cdccf57d86d731425f059e0b71a16e5875d284549724f34b248959b"
+    },
+    {
+      "path": "pgsurgery.sgml",
+      "bytes": 2926,
+      "sha256": "2dccad5d7513f2305d4020ec0bde587f6c67413ccdbe6506cc7bc25169088422"
+    },
+    {
+      "path": "pgtrgm.sgml",
+      "bytes": 23071,
+      "sha256": "e954e47b06fa3ff762501c104fd04aeea774183a7ccbb5c71ba846a14ea106f5"
+    },
+    {
+      "path": "pgvisibility.sgml",
+      "bytes": 6086,
+      "sha256": "cc2851391fa457f8e08da4e93235873895260b723123fb6a5446d1f8aaa2665a"
+    },
+    {
+      "path": "pgwalinspect.sgml",
+      "bytes": 10557,
+      "sha256": "bece673a132079bf2eda816126416967ddbf8ffb01ebe7d06f50aab5055ea125"
+    },
+    {
+      "path": "planstats.sgml",
+      "bytes": 32561,
+      "sha256": "6271c49dc6c341f5bd985c2d05ffab4f202dcaaa1057cdeb182894347b8694d8"
+    },
+    {
+      "path": "plhandler.sgml",
+      "bytes": 10068,
+      "sha256": "f0d720ad7838be80ceb4a5a25b8061067cdca66864108cc3019f87c13ae75009"
+    },
+    {
+      "path": "plperl.sgml",
+      "bytes": 55945,
+      "sha256": "30b8f02be0911555433c4ebb28329a4557b06dca403230f3f438b911c9b7017c"
+    },
+    {
+      "path": "plpgsql.sgml",
+      "bytes": 232749,
+      "sha256": "b44e28ddf11952dc055d841ca7f785a3a69a9fb28e82ba10fdee7a0638d10592"
+    },
+    {
+      "path": "plpython.sgml",
+      "bytes": 50254,
+      "sha256": "c5f52eb7ee2c430bf3cb426abfd0964fd192d70ade1ea73e16ab560418482bb1"
+    },
+    {
+      "path": "pltcl.sgml",
+      "bytes": 45420,
+      "sha256": "6ee452ca6bc922866f7b524a9d03ec33dfd78183d75f3314f98b8716abd093de"
+    },
+    {
+      "path": "postgres-fdw.sgml",
+      "bytes": 61051,
+      "sha256": "7f281676ca688072455921a733e02cafe990439ad44ec7300c44d431868f0eea"
+    },
+    {
+      "path": "postgres.sgml",
+      "bytes": 8123,
+      "sha256": "8becdc072d08b07da4f91a6fe0564963e11700d5e34386c6de431aac2aef170a"
+    },
+    {
+      "path": "problems.sgml",
+      "bytes": 15389,
+      "sha256": "8ada1678526cd26d37caf08102b21bee89532d4d00f5fd0551d003c86d0e45f1"
+    },
+    {
+      "path": "protocol.sgml",
+      "bytes": 264235,
+      "sha256": "66f784e1b31a4eb46513dfbdd48f1fc9f36c8bbc60f066dc60798ba0305da762"
+    },
+    {
+      "path": "queries.sgml",
+      "bytes": 104821,
+      "sha256": "68dd2776c31650f724b2af5d0375acedd816129b031e5ab13481a9a5908bde7c"
+    },
+    {
+      "path": "query.sgml",
+      "bytes": 31778,
+      "sha256": "a2b20155802ca82f4ae77d84552b2df4f85f0b7491836208809e3a3bfe7b3052"
+    },
+    {
+      "path": "rangetypes.sgml",
+      "bytes": 22350,
+      "sha256": "cfeffb134d2acc2ec45141726583b041410665c4a2f8ecf66cd3f9484a7f0014"
+    },
+    {
+      "path": "regress.sgml",
+      "bytes": 41609,
+      "sha256": "3958983b682bfa90c81e62b6625993748b0a4c1f52e703a79e124d5b760014e5"
+    },
+    {
+      "path": "release-19.sgml",
+      "bytes": 153625,
+      "sha256": "822d35e21a1c7ca7c46c2e04eb230ee77ea8fff4b9b455d1200fd9e3090fb239"
+    },
+    {
+      "path": "release.sgml",
+      "bytes": 3184,
+      "sha256": "0b57c58bd45008793f792d0f7ce58d6b88720b83468287e6dc1eeeb6850b4fef"
+    },
+    {
+      "path": "replication-origins.sgml",
+      "bytes": 4600,
+      "sha256": "abd835920c048541115294dfeda54b5988929277597ac3a0f77a9643e7e92882"
+    },
+    {
+      "path": "rowtypes.sgml",
+      "bytes": 19931,
+      "sha256": "28332ac05f42c15705310eb6b8c90737eb70e442eb43c90d52165c75b49e2382"
+    },
+    {
+      "path": "rules.sgml",
+      "bytes": 94899,
+      "sha256": "6d2abf2a03b8df34551ad50590496c34dce0649fccccc9d7b5b73c8ade7a9ec7"
+    },
+    {
+      "path": "runtime.sgml",
+      "bytes": 121161,
+      "sha256": "e005365ff361ccb48e4ebf41709d6d05c6116852710c87b4f083cad0013c6e5f"
+    },
+    {
+      "path": "seg.sgml",
+      "bytes": 13762,
+      "sha256": "d28bec49b57592257d8b4d230650f5dfd6e014387739179f063a0dfe1901ad5c"
+    },
+    {
+      "path": "sepgsql.sgml",
+      "bytes": 31909,
+      "sha256": "3cf3db809d9c3c56bd5c13d7ae8521d00fe6373313078f0fe39d007b7986d16a"
+    },
+    {
+      "path": "sourcerepo.sgml",
+      "bytes": 2383,
+      "sha256": "a846453e90f56ffee374149a0977783f2ed912b56a7e08b5badd4b589cda8ad9"
+    },
+    {
+      "path": "sources.sgml",
+      "bytes": 37952,
+      "sha256": "efea2f108282f362af4fd4a4bea1aad2dd8e8102c646a32617deb51193e02101"
+    },
+    {
+      "path": "spgist.sgml",
+      "bytes": 53464,
+      "sha256": "e66cc67c7f784fef589f32a7ab2b6c9c3355292053e55aa83b04a56da04af69f"
+    },
+    {
+      "path": "spi.sgml",
+      "bytes": 153877,
+      "sha256": "808b4c6248d49cb0597b04db704ee1accb9b7615b67a4a53197f59b61a311ca6"
+    },
+    {
+      "path": "sslinfo.sgml",
+      "bytes": 7437,
+      "sha256": "8a8a50b6512b76d7b3b2f1bd5b8c916e673eb47d137f31f9e73b399d542a6b4b"
+    },
+    {
+      "path": "start.sgml",
+      "bytes": 15668,
+      "sha256": "95a98a7b246d1927c972fac2b341501fa6427dab6585eb60010586a7e2174138"
+    },
+    {
+      "path": "storage.sgml",
+      "bytes": 46256,
+      "sha256": "97761818c2d9c9b630838002f5b3da1001cf188d1679a6cb8f4996ff1e280904"
+    },
+    {
+      "path": "syntax.sgml",
+      "bytes": 104616,
+      "sha256": "58d721c095db579985c32b2482d342f1731efdb03f55e1e7d3da77e55570eae3"
+    },
+    {
+      "path": "system-views.sgml",
+      "bytes": 192233,
+      "sha256": "e5df1410ff32f02e407a47268baf1d6610f518d2e3b8f3563d631124eb84ddf1"
+    },
+    {
+      "path": "tableam.sgml",
+      "bytes": 5910,
+      "sha256": "8ef18b3b92aefea580903bed453decd92cdabb0563936ffe6cdeb01d0a733430"
+    },
+    {
+      "path": "tablefunc.sgml",
+      "bytes": 31687,
+      "sha256": "88ff310abfa8e2dc6eecd2cc4f6b9ab7645040417f86c145a582b24af504303c"
+    },
+    {
+      "path": "tablesample-method.sgml",
+      "bytes": 12420,
+      "sha256": "61d554c088220a1d5c620f88957d7944fbec1def97223561476b1dfa0a5ac962"
+    },
+    {
+      "path": "targets-meson.sgml",
+      "bytes": 6655,
+      "sha256": "e48e657deaba73ba79312c30423867cd49316bada32aba2cc0e0a1de207414f5"
+    },
+    {
+      "path": "tcn.sgml",
+      "bytes": 3099,
+      "sha256": "d07ef60215d235b457e561edbda1afa489d28c3f446dfce414069964530962eb"
+    },
+    {
+      "path": "test-decoding.sgml",
+      "bytes": 2391,
+      "sha256": "95eb37310b8bad9c4212cfad823a8f02f9b78f26440677b767b7c4c8bf5ea484"
+    },
+    {
+      "path": "textsearch.sgml",
+      "bytes": 151894,
+      "sha256": "d261a4811ba8f6daa4045edcb1549213ef4c0bae3465cd396796e97cd06508bb"
+    },
+    {
+      "path": "trigger.sgml",
+      "bytes": 41724,
+      "sha256": "f21bea892d743b852d60ded74b82cb9670bffa89cc216e487fbb9a49524101bb"
+    },
+    {
+      "path": "tsm-system-rows.sgml",
+      "bytes": 2181,
+      "sha256": "1e933aa836b2a3000617a575d3d5feee4ef5972cd12e03ab4cfc81d8cc44aaec"
+    },
+    {
+      "path": "tsm-system-time.sgml",
+      "bytes": 2357,
+      "sha256": "7f1638d0d05b15d47479239b34283a48279635b5cd97c0d019f4ce27a308a0e1"
+    },
+    {
+      "path": "typeconv.sgml",
+      "bytes": 43139,
+      "sha256": "891a99bbac4b4d5af1af8ab05227ee6a52e3be43571d6b7fb1e0a0b42a86bf7a"
+    },
+    {
+      "path": "unaccent.sgml",
+      "bytes": 7002,
+      "sha256": "575ed3f31972d76547ddd1869d159cbb1a105d0042d0d48bfabca5765cb8588c"
+    },
+    {
+      "path": "user-manag.sgml",
+      "bytes": 36761,
+      "sha256": "1f048cd1d80f09f0a4a0cc441ffcd6c4065b9032cdd12c760201472bc4cae4c0"
+    },
+    {
+      "path": "uuid-ossp.sgml",
+      "bytes": 8593,
+      "sha256": "98d11be2f77c7d0bc0fb11226c3dc5ce89bc33b78ec996fd8a85adb8f28d09be"
+    },
+    {
+      "path": "vacuumlo.sgml",
+      "bytes": 7093,
+      "sha256": "c41ac26a94a66905e9d7979703b327a7f5251066efc41ee19bbae542e02055ec"
+    },
+    {
+      "path": "version.sgml",
+      "bytes": 53,
+      "sha256": "61b49f734814aadfed417a24c71c4a0e5263d5435bb83c29b86eeee0e8340d7d"
+    },
+    {
+      "path": "wait_event_types.sgml",
+      "bytes": 50061,
+      "sha256": "25bd1cd9646486f6f23f6b122a545ecc6c1d570713a3cb26b6f9a9826f5b21cd"
+    },
+    {
+      "path": "wal-for-extensions.sgml",
+      "bytes": 1208,
+      "sha256": "8e7ef15d5c6ec01b387ba0eefc554ac8e5fb60b8adcc63320b6b4600423f53c3"
+    },
+    {
+      "path": "wal.sgml",
+      "bytes": 48203,
+      "sha256": "5d736b26e662bfe9f3a0763787807b43368331a2e58d74b8354804ae81278fbd"
+    },
+    {
+      "path": "xact.sgml",
+      "bytes": 8642,
+      "sha256": "b48fbe8bd02ce3d1181a350c88c8baa6e11c73edc90a936e77b180daef328c5c"
+    },
+    {
+      "path": "xaggr.sgml",
+      "bytes": 28655,
+      "sha256": "4bf9f5f300630558758b340a1e9f5bfb2c96e2ae61115efee1064227e5e79ef5"
+    },
+    {
+      "path": "xfunc.sgml",
+      "bytes": 163810,
+      "sha256": "aa27ec72dcc9b2a5559d5bbe24ce34f0c5ea9d32e911af26bed9f253dd461d56"
+    },
+    {
+      "path": "xindex.sgml",
+      "bytes": 53583,
+      "sha256": "4d310f71f5cdbae1e4fc2c075439f175fdd739ca5ca88a1281bc1eec9790b85e"
+    },
+    {
+      "path": "xml2.sgml",
+      "bytes": 16195,
+      "sha256": "80193a5e945d3f810573e630f1f6cea713c3c01bd061ddb9673fb41606527bea"
+    },
+    {
+      "path": "xoper.sgml",
+      "bytes": 20731,
+      "sha256": "b99bc29489c0b89e711bc60501afcba65d88892849b99cc772408610d5f7f1e8"
+    },
+    {
+      "path": "xplang.sgml",
+      "bytes": 9603,
+      "sha256": "52efa13171855d610256c8453fca4a9a592c4ea054fef626e03fed4e6eceeaf9"
+    },
+    {
+      "path": "xtypes.sgml",
+      "bytes": 14249,
+      "sha256": "16a071348164bda867585410db669098f86fe3ce4bf822cdf7557b3f9aed44d9"
+    }
+  ],
+  "generated_includes": [
+    "version.sgml",
+    "features-supported.sgml",
+    "features-unsupported.sgml",
+    "errcodes-table.sgml",
+    "keywords-table.sgml",
+    "targets-meson.sgml",
+    "wait_event_types.sgml"
+  ],
+  "missing_generated_includes": []
+}
